@@ -71,6 +71,7 @@ jobs:
           if [ ! -d "repo" ]; then
             echo "Initializing OSTree repository..."
             ostree init --repo=repo --mode=archive-z2
+            cp icon.svg repo/
           fi
           flatpak build-import-bundle --gpg-sign=${GPG_KEY} repo aarch64/Frontier.flatpak
           flatpak build-import-bundle --gpg-sign=${GPG_KEY} repo x86_64/Frontier.flatpak
