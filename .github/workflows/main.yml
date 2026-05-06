@@ -1,0 +1,92 @@
+name: Build
+on: workflow_dispatch
+jobs:
+  flatpak:
+    name: "Flatpak"
+    environment: "GPG Sign"
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-50
+      options: --privileged
+    strategy:
+      matrix:
+        variant:
+          - arch: x86_64
+            runner: ubuntu-24.04
+          - arch: aarch64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.variant.runner }}
+    steps:
+      - name: Import GPG
+        id: import-gpg
+        uses: crazy-max/ghaction-import-gpg@v7.0.0
+        with:
+          gpg_private_key: ${{ secrets.GPG_KEY }}
+          passphrase: ${{ secrets.GPG_KEY_PASSWORD }}
+
+      - uses: actions/checkout@v6
+
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          bundle: Frontier.flatpak
+          manifest-path: audio.xpans.Frontier.yml
+          gpg-sign: ${{ steps.import-gpg.outputs.keyid }}
+          cache-key: flatpak-builder-${{ github.sha }}
+          arch: ${{ matrix.variant.arch }}
+          verbose: true
+
+  commit:
+    name: "Commit repo changes"
+    needs: flatpak
+    runs-on: ubuntu-latest
+    environment: "GPG Sign"
+    permissions:
+      contents: write
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-50
+      options: --privileged
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: Frontier-aarch64.flatpak
+          path: aarch64
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: Frontier-x86_64.flatpak
+          path: x86_64
+
+      - name: Import GPG
+        id: import-gpg
+        uses: crazy-max/ghaction-import-gpg@v7.0.0
+        with:
+          gpg_private_key: ${{ secrets.GPG_KEY }}
+          passphrase: ${{ secrets.GPG_KEY_PASSWORD }}
+
+      - name: Add bundles to OSTree repo
+        env:
+          GPG_KEY: ${{ steps.import-gpg.outputs.keyid }}
+        run: |
+          if [ ! -d "repo" ]; then
+            echo "Initializing OSTree repository..."
+            ostree init --repo=repo --mode=archive-z2
+          fi
+          flatpak build-import-bundle --gpg-sign=${GPG_KEY} repo aarch64/Frontier.flatpak
+          flatpak build-import-bundle --gpg-sign=${GPG_KEY} repo x86_64/Frontier.flatpak
+          flatpak build-update-repo --gpg-sign=${GPG_KEY} --generate-static-deltas --prune repo
+          find repo -type d -empty -not -path "./.git/*" -exec touch {}/.gitkeep \;
+
+      - name: "Prepare Git"
+        run: git config --global safe.directory $(realpath .)
+
+      - name: "Use GitHub Actions Bot"
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+
+      - name: Add & Commit
+        run: |
+          git add repo
+          git commit -m 'Add newly built Flatpak bundles to repo'
+          git push

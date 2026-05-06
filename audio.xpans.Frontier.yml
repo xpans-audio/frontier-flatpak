@@ -1,0 +1,61 @@
+id: audio.xpans.Frontier
+runtime: org.gnome.Platform
+runtime-version: "50"
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.node24
+  - org.freedesktop.Sdk.Extension.rust-stable
+finish-args:
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  - --share=network
+  - --device=dri
+  - --filesystem=home
+build-options:
+  append-path: /run/build/frontier/.npm-global/bin:/usr/lib/sdk/node24/bin:/usr/lib/sdk/rust-stable/bin
+  env:
+    npm_config_nodedir: /usr/lib/sdk/node24
+    npm_config_prefix: /run/build/frontier/.npm-global
+    CARGO_NET_OFFLINE: "true"
+    CARGO_HOME: /run/build/frontier/cargo
+
+modules:
+  - name: frontier
+    buildsystem: simple
+    sources:
+      - node-sources.json
+      - cargo-sources.json
+      - type: git
+        url: "https://github.com/xpans-audio/frontier.git"
+        commit: 682288ab35fb476937dddb206cf15de16d4fb1e5
+      - type: file
+        path: audio.xpans.Frontier.metainfo.xml
+      - type: file
+        path: audio.xpans.Frontier.desktop
+    build-options:
+      build-args:
+        - --share=network
+      env:
+        XDG_CACHE_HOME: /run/build/frontier/cache
+        npm_config_cache: /run/build/frontier/npm-cache
+    build-commands:
+      - mkdir -p /run/build/frontier/.npm-global
+      - npm install -g pnpm
+
+      - pnpm install --offline --frozen-lockfile
+      - cargo --offline fetch --manifest-path src-tauri/Cargo.toml
+      - pnpm tauri build --no-bundle
+
+      - install -Dm755 -T src-tauri/target/release/frontier /app/bin/Frontier
+      - mkdir -p /app/share/icons/hicolor/32x32/apps/
+      - mkdir -p /app/share/icons/hicolor/64x64/apps/
+      - mkdir -p /app/share/icons/hicolor/128x128/apps/
+      - mkdir -p /app/share/icons/hicolor/scalable/apps/
+      - cp -T src-tauri/icons/32x32.png /app/share/icons/hicolor/32x32/apps/audio.xpans.Frontier.png
+      - cp -T src-tauri/icons/64x64.png /app/share/icons/hicolor/64x64/apps/audio.xpans.Frontier.png
+      - cp -T src-tauri/icons/128x128.png /app/share/icons/hicolor/128x128/apps/audio.xpans.Frontier.png
+      - cp -T src-tauri/icons/icon.svg /app/share/icons/hicolor/scalable/apps/audio.xpans.Frontier.svg
+      - install -Dm644 -t /app/share/metainfo/ audio.xpans.Frontier.metainfo.xml
+      - install -Dm644 -t /app/share/applications/ audio.xpans.Frontier.desktop
+command: Frontier

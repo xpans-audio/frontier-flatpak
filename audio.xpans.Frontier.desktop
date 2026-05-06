@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Frontier
+Comment=Render spatial audio scenes in the xpans Ecosystem
+Icon=audio.xpans.Frontier
+Exec=Frontier
+Terminal=false
+Categories=Audio;
+Keywords=xpans;frontier;audio;spatial;render;

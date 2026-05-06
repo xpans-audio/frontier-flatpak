@@ -1,0 +1,1221 @@
+[
+    {
+        "type": "archive",
+        "url": "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.27.7.tgz",
+        "strip-components": 1,
+        "sha512": "4644ff6176014d250ba37f9a7fc21bd32907f2ed8c061e7ba3babf0c0b37953265c95424810be5acf4e78c8cf344f4326afc6d3ed7e0d04a29bc3c88b748f5ac",
+        "dest": "flatpak-node/cache/esbuild/.package/@esbuild/linux-arm@0.27.7",
+        "only-arches": [
+            "arm"
+        ]
+    },
+    {
+        "type": "archive",
+        "url": "https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.27.7.tgz",
+        "strip-components": 1,
+        "sha512": "4593c7068c57b8d9cf40ef6bbe38798dd9119958b392d913ed3083903990d16d92c07227282015f79191baf752bc0ef0e153307c28d488fc038b464ee8d7def4",
+        "dest": "flatpak-node/cache/esbuild/.package/@esbuild/linux-arm64@0.27.7",
+        "only-arches": [
+            "aarch64"
+        ]
+    },
+    {
+        "type": "archive",
+        "url": "https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.27.7.tgz",
+        "strip-components": 1,
+        "sha512": "180e3c68a364c900db7772ad929958593d74d82e6c9ff1194d8e1744e93138d82bb873d4ef697e816f857c5f2d7f67058de1da45b5a93986bfb91073fd7ab53e",
+        "dest": "flatpak-node/cache/esbuild/.package/@esbuild/linux-ia32@0.27.7",
+        "only-arches": [
+            "i386"
+        ]
+    },
+    {
+        "type": "archive",
+        "url": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.27.7.tgz",
+        "strip-components": 1,
+        "sha512": "873ce79800cfb7e3a6b18cf0d44137ddc700f873dd22a88246aedc41e2f5265ab681bd7e3b258190c0ab606049facc55cef7b664911579e3db2ccda2108652c4",
+        "dest": "flatpak-node/cache/esbuild/.package/@esbuild/linux-x64@0.27.7",
+        "only-arches": [
+            "x86_64"
+        ]
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@bufbuild/protobuf/-/protobuf-2.12.0.tgz",
+        "sha512": "07f5e509a1483fc2cec33a3e6f3e6e17301362891cc0229072086a9e57f04a6339797fea4e4bc30670cfb3e817b57fd1ca3c49e0346290409c3c96f200b03c14",
+        "dest-filename": "@bufbuild__protobuf-2.12.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.27.7.tgz",
+        "sha512": "10a5f74309a1cf578c74426892100baf46220f496140dc03aa43d8c8f8624b02ab87bff82918d0734e2c67c75bfb90d55676752e66cd0c8d6e00c3c45019d03e",
+        "dest-filename": "@esbuild__aix-ppc64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.27.7.tgz",
+        "sha512": "8db3d7bc1e188f6c8157b1d47c4d8a1dee06257e75429942375a466d88efb320996d09a27acdbd12825b90473ebd8b94e68e3901f427dfbbd99725f2e1827c45",
+        "dest-filename": "@esbuild__android-arm-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/android-arm64/-/android-arm64-0.27.7.tgz",
+        "sha512": "eb674f647a485f3bc285fbdf2c9a30deae5d0ed88d324c224733f295209fae22ef65eab46b56d60a1ac6c7f05b51b3f03abb1628c9fc89d4a5964973072f9d81",
+        "dest-filename": "@esbuild__android-arm64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.27.7.tgz",
+        "sha512": "c7956930e0e77950dbef43d85765503a621452206d6370f798f046f0dc559390a882779886447b326337c91fee31d2132eb0b59a5fcd575ae3e1b309bb2f4c0a",
+        "dest-filename": "@esbuild__android-x64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.27.7.tgz",
+        "sha512": "e6572476a7ae04f94a530be80972202360fdfc00663eadd1769ec87cbef4dfddd881a012b7bb5b8eedc073e78f562dca0c7e8dd91a9e3df1e75e4683b58f5f93",
+        "dest-filename": "@esbuild__darwin-arm64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.27.7.tgz",
+        "sha512": "ad89d7aca717b93ed9f962f92bdf348d515dbd52a1087854c2277e743610a47faabbe4de7dca2688c009a48882d84337463b6ad2c3b74ad315ffedf0dcccb2a9",
+        "dest-filename": "@esbuild__darwin-x64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.27.7.tgz",
+        "sha512": "078f0fa9e0ac1203adccc13619b34cdaba14dbd00c4ee38837dd5db0c3b7d2df98762b37cffdcd8288f98619ec3924b03734bee89a69a96b2e853a7a13cda5db",
+        "dest-filename": "@esbuild__freebsd-arm64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/freebsd-x64/-/freebsd-x64-0.27.7.tgz",
+        "sha512": "8ce0432b95c48c0e26e4824addba40405f7f2de96efd9f5971d85344b7f871a8e507ef151211454635a07f2dccd4ee2b3b6190fdbd9d2f00941a9885fde01335",
+        "dest-filename": "@esbuild__freebsd-x64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.27.7.tgz",
+        "sha512": "4644ff6176014d250ba37f9a7fc21bd32907f2ed8c061e7ba3babf0c0b37953265c95424810be5acf4e78c8cf344f4326afc6d3ed7e0d04a29bc3c88b748f5ac",
+        "dest-filename": "@esbuild__linux-arm-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.27.7.tgz",
+        "sha512": "4593c7068c57b8d9cf40ef6bbe38798dd9119958b392d913ed3083903990d16d92c07227282015f79191baf752bc0ef0e153307c28d488fc038b464ee8d7def4",
+        "dest-filename": "@esbuild__linux-arm64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.27.7.tgz",
+        "sha512": "180e3c68a364c900db7772ad929958593d74d82e6c9ff1194d8e1744e93138d82bb873d4ef697e816f857c5f2d7f67058de1da45b5a93986bfb91073fd7ab53e",
+        "dest-filename": "@esbuild__linux-ia32-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.27.7.tgz",
+        "sha512": "6b83ceaee34cda85ac0f858abc148428622259017c7d9380b327073ade8906967e24dda7d891fd580bf9e923b2bbd5f922a023a9220f4da264a8df05ed7390e5",
+        "dest-filename": "@esbuild__linux-loong64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.27.7.tgz",
+        "sha512": "29a6d3e48e92b62ac67c8cf414c825d48f91d47ef71a9d287cbf40de71b78bf718149cca1e1a2e055e5558ad424a02af55a1b8ab544da424d1d8bb93541ddf23",
+        "dest-filename": "@esbuild__linux-mips64el-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/linux-ppc64/-/linux-ppc64-0.27.7.tgz",
+        "sha512": "811b0be31eb0b061c646a86d23e89fa4dfefa4e15342d9dbb2ea54179479613020fb2fe529e9584758576e705dcc38c66cc6235492c94ddd8e16631ec0083095",
+        "dest-filename": "@esbuild__linux-ppc64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.27.7.tgz",
+        "sha512": "84bdb92dbc4ed503a7806ceed94e71797b715dc5befc6bcc3777a300da9793167fa29c9201932b73ef4b63f5b28c06a7e35ba7ad1dd8ae6b53b14a704fae889d",
+        "dest-filename": "@esbuild__linux-riscv64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/linux-s390x/-/linux-s390x-0.27.7.tgz",
+        "sha512": "da4f20a3c61cbb529be3abc47a586ed6fa843fe51e4558f6cd8d694ae3dd82f6dde72900c3cd8baeba36f2f5d4ad19b312c515d0dcc27f9e3201120af2bd1f77",
+        "dest-filename": "@esbuild__linux-s390x-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.27.7.tgz",
+        "sha512": "873ce79800cfb7e3a6b18cf0d44137ddc700f873dd22a88246aedc41e2f5265ab681bd7e3b258190c0ab606049facc55cef7b664911579e3db2ccda2108652c4",
+        "dest-filename": "@esbuild__linux-x64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/netbsd-arm64/-/netbsd-arm64-0.27.7.tgz",
+        "sha512": "6faa6ab6b41d8a0641c19c409f55296b3122b2fc1a203bdd6cc6e6ae5cbb7034cc167c3ffb7955c7109318eae43d59ec608a2c2495c0b082c6f577104be62eeb",
+        "dest-filename": "@esbuild__netbsd-arm64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/netbsd-x64/-/netbsd-x64-0.27.7.tgz",
+        "sha512": "39f6ad90ba23afa53e58de440d8ba8421b4cfb5c5ca3effa152cc9267b96894c3979572271bc8adddab911e57f4074f5bb2e86a038466c5a69ad4887518820af",
+        "dest-filename": "@esbuild__netbsd-x64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/openbsd-arm64/-/openbsd-arm64-0.27.7.tgz",
+        "sha512": "005ba88cc413c40cfbe45a3c89d55caa84161072171516ce7354eb55c15280266d41f49d735457801ded8ce9ff92b44710d501e23d346df1a3ca5da626b537ec",
+        "dest-filename": "@esbuild__openbsd-arm64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/openbsd-x64/-/openbsd-x64-0.27.7.tgz",
+        "sha512": "f80d4d2667ccf16343bf908b550609e4fb21b919bfe1c23a58c6518356f2d46c0f2103c24ecd462c4507c22890193e730ddc8b89133f9751b43efe7882fb4a22",
+        "dest-filename": "@esbuild__openbsd-x64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/openharmony-arm64/-/openharmony-arm64-0.27.7.tgz",
+        "sha512": "f8aaef61bfc2f3303d094fe0d2c47ac36441c3b20673927604f9dcddd61ce552711c2485d7234cc535792d0ec6b8ab5e41766db298c56e2b96e7f74e8fb1f863",
+        "dest-filename": "@esbuild__openharmony-arm64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/sunos-x64/-/sunos-x64-0.27.7.tgz",
+        "sha512": "8a492d221141cd036dfd00f238be7cd2d8bdfb998bfd865e50f294da2bc6b468dd4d8a2acfa8ce6e3ea738c7e1012a52e0653843f0a587542dc5602f71829a98",
+        "dest-filename": "@esbuild__sunos-x64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.27.7.tgz",
+        "sha512": "ef24616c7bcfa92a51515ed0db456e0f06e35b99083304c7a69b6e53357e000e3a9223f37b967baa0b7a08b08ade9585ac778d7c377554a8323f83be9e0d7b08",
+        "dest-filename": "@esbuild__win32-arm64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/win32-ia32/-/win32-ia32-0.27.7.tgz",
+        "sha512": "4a6c0a5dee951c8c9961b04b26b84ea0225107f675b5c9339a04cb7c560e7e9300c7adc124468bf44c48f31eefd2800edd987a0ff3a2d60571118af9a1408587",
+        "dest-filename": "@esbuild__win32-ia32-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.27.7.tgz",
+        "sha512": "e7a8620093e1c10d51e22fb6d45545ed5f24483e73653747715b9114c5b4867ef9def55f40df31971e2e38f4f8c68187d19fe85404ee47cd808aa4930c8a5a1e",
+        "dest-filename": "@esbuild__win32-x64-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz",
+        "sha512": "da492dffb9e227a32010fc45d1b61d43a7ad65a03e7d0bc370b29c921cb5c8840ecdaa0a8c10634a3eb7fda2d58d8137aa146de5dbccfae5327c283a50a0816c",
+        "dest-filename": "@jridgewell__gen-mapping-0.3.13.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz",
+        "sha512": "2c8f6effe95a606e03b354c3292256d983eb22571560ec22d9f502eb1078de5b9e0a383157895f7ce0990ad605887e9334e5feb50297c7ded3e082876e1c8711",
+        "dest-filename": "@jridgewell__remapping-2.3.5.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz",
+        "sha512": "6d12128022233f6d3fb5b5923d63048b9e1054f45913192e0fd9492fe508c542adc15240f305b54eb6f58ccb354455e8d42053359ff98690bd42f98a59da292b",
+        "dest-filename": "@jridgewell__resolve-uri-3.1.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz",
+        "sha512": "71843ddf5d20aeac6e7966e5f96b885086a251a0dc8fb58eab97d58449633558117ce52163d7f2db34ef7e8a96b2779b87c4a5ef45527056c80af2672ca0743a",
+        "dest-filename": "@jridgewell__sourcemap-codec-1.5.5.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz",
+        "sha512": "cf3351f9275048327373c8e869e3fc410a0242bf0db98c76748232b65d507811191c9f6e5ba85e6ecad881bcfc849c1441aa374d608cb667d5f0dbb5b7038b03",
+        "dest-filename": "@jridgewell__trace-mapping-0.3.31.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-android-arm64/-/watcher-android-arm64-2.5.6.tgz",
+        "sha512": "610c524b7e2d3c5ffa646eebfc887dc72fa43ff5b079d88452caa6b5fd1cb825794cf3cac3f3d01d186e794a3a25d78525aa95de9ca39b419d623668b5b46dfc",
+        "dest-filename": "@parcel__watcher-android-arm64-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-darwin-arm64/-/watcher-darwin-arm64-2.5.6.tgz",
+        "sha512": "67665dae7c325efbef76d4472e6338927c9d21d53d69d3b70f89ffd1c562a45deb462c0ffb7fec7f3a40c00fea2852fa8b532875a69b914ec86e978c06089510",
+        "dest-filename": "@parcel__watcher-darwin-arm64-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-darwin-x64/-/watcher-darwin-x64-2.5.6.tgz",
+        "sha512": "1e0bce7f75bd7618ad85cc0e597f6e0d9ca7d655bd47eeed3d9e2cba0f8d1ab188a38464d610172c46dc1f54d04aac6db343585d794e5aa569bd2d52152e1f46",
+        "dest-filename": "@parcel__watcher-darwin-x64-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-freebsd-x64/-/watcher-freebsd-x64-2.5.6.tgz",
+        "sha512": "bc9562f3277fab327110a1e479e9a1ef0dd8027e91242b58944e073cca159c2a485c4cd2af112b056e5224180a2db5d4dd6748a648c14de50db720559fc4d19e",
+        "dest-filename": "@parcel__watcher-freebsd-x64-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-linux-arm-glibc/-/watcher-linux-arm-glibc-2.5.6.tgz",
+        "sha512": "f498987c1ea1e81815e740827dab1f2dffeebce709b24312c1c747d4f1c7f6bbd2d48acdcbccda77a21454f5547e65ebfaef8a9bd23171f30bce074eb9dcfd11",
+        "dest-filename": "@parcel__watcher-linux-arm-glibc-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-linux-arm-musl/-/watcher-linux-arm-musl-2.5.6.tgz",
+        "sha512": "55ede05021b9ee7b94512ca306afcc00cd02cc0aedb883b1b01750f9fb73ea1a3c9fbb358bd13536693fc663f7db7af660bd1238db3512ec2a069daed64e5fc6",
+        "dest-filename": "@parcel__watcher-linux-arm-musl-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-linux-arm64-glibc/-/watcher-linux-arm64-glibc-2.5.6.tgz",
+        "sha512": "7f683f0d3dcd8463dd066316628c62c6a62bdeffd45dc98b398cb5e81c744ccdb44dc85dbb0af811a09b9b1875df6d53001a8f183a52f03fe080e4da9638a338",
+        "dest-filename": "@parcel__watcher-linux-arm64-glibc-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-linux-arm64-musl/-/watcher-linux-arm64-musl-2.5.6.tgz",
+        "sha512": "a9bea768c0c695b0b07612e3ea182854a265da874bdf8cf6b2a902ed9ea4ce2afc6f95bae56603a4b07a474e8a69bbd9760a0723fcf191ee1bdf3474c006c34c",
+        "dest-filename": "@parcel__watcher-linux-arm64-musl-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-linux-x64-glibc/-/watcher-linux-x64-glibc-2.5.6.tgz",
+        "sha512": "91b4f9c2f350971ecd6868f33c5bbc9d5216d6b5aa57bf343bb66d923b9668f520a6fd8d305a636044558b45188f59ac64dc82cc695a09612dcdcf9ec633066d",
+        "dest-filename": "@parcel__watcher-linux-x64-glibc-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-linux-x64-musl/-/watcher-linux-x64-musl-2.5.6.tgz",
+        "sha512": "d49445782fa1ed1757c25747cd3b2676d611fcabbc4b294b81353fade32ea9d543ec2b4bc1fd1547516a7a9ad9d1e1d090ed2faac6ef14b5d49989bfb8d28906",
+        "dest-filename": "@parcel__watcher-linux-x64-musl-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-win32-arm64/-/watcher-win32-arm64-2.5.6.tgz",
+        "sha512": "dee93279b8dce9e1a5c3dc91b7aefc0f1545eeb8d76ad5a21ef4d7aa98592efa3b682e4d744805b9f5708c57d8e758a36045a95dba85e63b6b2b6ef9cf9d83e1",
+        "dest-filename": "@parcel__watcher-win32-arm64-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-win32-ia32/-/watcher-win32-ia32-2.5.6.tgz",
+        "sha512": "937e722e9d59330c1e7b7133fe9c418b971fe00a012985e3d34099f348d4cf987ca6ba62690b2244f290331a0bb2d36ea9edaf47844d3c4004723105ce1133fe",
+        "dest-filename": "@parcel__watcher-win32-ia32-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher-win32-x64/-/watcher-win32-x64-2.5.6.tgz",
+        "sha512": "85b42561c0aae5d9405fd431fa415bd051ee7babdb8e57f416b37348a7582b600f51feed19f1b14029368a11111266d1e9931cd0c5400f94485ffe358295334f",
+        "dest-filename": "@parcel__watcher-win32-x64-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@parcel/watcher/-/watcher-2.5.6.tgz",
+        "sha512": "b66999de543101efe4ffeacd9d74116b0278363c4eda1aa238b4c7bd6721b466542e9e11c857a1e9a5385dd3980457b6284d684a1413bf801b94eb3688eacd9d",
+        "dest-filename": "@parcel__watcher-2.5.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-android-arm-eabi/-/rollup-android-arm-eabi-4.60.3.tgz",
+        "sha512": "c77e42356fc03571b7844fc4669454f0c5d7d490cdf3a8416f6c0c180b65b64cfba5ce9cc608e9cb538c31f0e8b0e43eda15aa2246a0fdf1a893561a772f671b",
+        "dest-filename": "@rollup__rollup-android-arm-eabi-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-android-arm64/-/rollup-android-arm64-4.60.3.tgz",
+        "sha512": "c70df1b640c0a483866b27a1a76f91cf8ce299f91a5fae6be2de3b8b2fb29900761b888908105f8f4a20560e63a6f8e99fc5169fffaaf6da6bc6579878da771f",
+        "dest-filename": "@rollup__rollup-android-arm64-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.60.3.tgz",
+        "sha512": "be8e98e507e9c7bff911a6a62308b45aa5b6fb37e2bac56284a6ad2efb4dd55155cb70f5dee11193fea064b5355221d12fa7c35ea8ff10b21e5511a7bdc4c4d6",
+        "dest-filename": "@rollup__rollup-darwin-arm64-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-darwin-x64/-/rollup-darwin-x64-4.60.3.tgz",
+        "sha512": "0fed1019c6610734cdf36c1e3a7b12958ed5efe44c98fb85d4291bc72300184f3e6477948f26fbe99896981942bbffc041038dbf172a45bc194da8d92aa8ee3b",
+        "dest-filename": "@rollup__rollup-darwin-x64-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-freebsd-arm64/-/rollup-freebsd-arm64-4.60.3.tgz",
+        "sha512": "e879ef1c24fb7c3ca3e91d0f87b03ac7c7504bf4b7f0c0a54567832ea73431d7d69318e2bb51d20d8add3e1a9220bce34c80bfa675db6c96e8f9fb7e832ffd85",
+        "dest-filename": "@rollup__rollup-freebsd-arm64-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-freebsd-x64/-/rollup-freebsd-x64-4.60.3.tgz",
+        "sha512": "2872e00b758a954616dd28452a79e8b190ce274c6383dce9edabb7b089b66ecfed181782da2a66bd187f37b24a8b4b7d51edb40b476912c862f1652e6e0f9c9c",
+        "dest-filename": "@rollup__rollup-freebsd-x64-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-arm-gnueabihf/-/rollup-linux-arm-gnueabihf-4.60.3.tgz",
+        "sha512": "0d5e9f268c4461624ebda648b2893b2ab625d2d3ef81ae4e676caf28734d63293fdaba0c2ea4006c686befc110e58847a6784b2890f74b5585bac024994b95e6",
+        "dest-filename": "@rollup__rollup-linux-arm-gnueabihf-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-arm-musleabihf/-/rollup-linux-arm-musleabihf-4.60.3.tgz",
+        "sha512": "9902a8240cefb8eb3a17e4d9c9b40ee0639348c52eeefd16771124db892b43fb94c57a0f4ed1e3b9a52e3e6161b4170ce0ad289ecf27ac4dc9ca14ee085b53ff",
+        "dest-filename": "@rollup__rollup-linux-arm-musleabihf-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-gnu/-/rollup-linux-arm64-gnu-4.60.3.tgz",
+        "sha512": "5a18e3daaa2227af8e389306a6d4d86b3689be33899be88a1e95d03353f72f31a3b7b15ffbe4e9ee71f837c27f05403b47d2077c3cb1e032487e589fc276e620",
+        "dest-filename": "@rollup__rollup-linux-arm64-gnu-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-musl/-/rollup-linux-arm64-musl-4.60.3.tgz",
+        "sha512": "e184cd1caa869e0e7eca266dde683bee79b2b827e635f5f87cf9b251aa4170893e05dc12c26096197394c615db0449051eda0de5ba0b8ffe4d38dfaee500bdb6",
+        "dest-filename": "@rollup__rollup-linux-arm64-musl-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-gnu/-/rollup-linux-loong64-gnu-4.60.3.tgz",
+        "sha512": "494de4365864a48e14aa551cd955cf18af68f3ce99b127867cc017d9b6b66fc0ca98c5eae002fb294ae449655b6fb92856ac78d58733c7a771e4f35aae022b10",
+        "dest-filename": "@rollup__rollup-linux-loong64-gnu-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-musl/-/rollup-linux-loong64-musl-4.60.3.tgz",
+        "sha512": "ea50cb9798784d7a41d664dfdab4169c093f2dc5ebc7dbc17eefc34f94c83e1bcc85159a67933190873cbb8949026068ea49537b5cb05c8507163ca55b9d39b2",
+        "dest-filename": "@rollup__rollup-linux-loong64-musl-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-gnu/-/rollup-linux-ppc64-gnu-4.60.3.tgz",
+        "sha512": "04ca3c6cec3c7af96ea7ff06f9c8f9c56b4fca9f77c4f772a12375e99cbdd10d906746584610ade99252c1bad1cc6f4702915a6e3c23da9db94d43c35ab873a9",
+        "dest-filename": "@rollup__rollup-linux-ppc64-gnu-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-musl/-/rollup-linux-ppc64-musl-4.60.3.tgz",
+        "sha512": "1342fc5f5759375fd1a61fb954f17a5e3d86ec926f3000955ed6a64c9203ad5238e18dcaf86f2041a30401abdba821936b5e889e9b6256b5fa78cea9989fbba8",
+        "dest-filename": "@rollup__rollup-linux-ppc64-musl-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-gnu/-/rollup-linux-riscv64-gnu-4.60.3.tgz",
+        "sha512": "a1927f5876957c7522440b664c07a8dc371ebcdb15bc7f266efa1d8d9cbb0f940abc279f3b7ef54a2291a71a03702c41dcf4d14cb6b258192f98340a4dc5ffb3",
+        "dest-filename": "@rollup__rollup-linux-riscv64-gnu-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-musl/-/rollup-linux-riscv64-musl-4.60.3.tgz",
+        "sha512": "0e16f287b8fd1726ccdd869381a1e65402f003c0245304cf71cc8243bf531bd00952c310aa03750c311936be3e4147f0896bcb0ee996e6f770ce879417e4cdc5",
+        "dest-filename": "@rollup__rollup-linux-riscv64-musl-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-s390x-gnu/-/rollup-linux-s390x-gnu-4.60.3.tgz",
+        "sha512": "7097755f95e11c7965b646b2a73d547162c0f00728222d5a5a1b2f6960ec903d68cf678a0b2a67aaf4d0f3290c348d114a69bb3644dd4aa4920fbcccd316ba22",
+        "dest-filename": "@rollup__rollup-linux-s390x-gnu-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.60.3.tgz",
+        "sha512": "0c064304741f1b6a10ba163b99ce88dffa81e0b5367d00a346fc5b0f077f25dbdbf5fca93f8209e2a9adbba94d8deb3a079df5008f1c83568a0b6762f7b6d4c4",
+        "dest-filename": "@rollup__rollup-linux-x64-gnu-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.60.3.tgz",
+        "sha512": "711c6c13c735de664e877bcffb02c3c6940146b3870c818e5b20cbf774b2d066bccb9d797c1702da98d47c5c147b94fbb6abd3bd66c2a60d5444cfc05dd5885c",
+        "dest-filename": "@rollup__rollup-linux-x64-musl-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-openbsd-x64/-/rollup-openbsd-x64-4.60.3.tgz",
+        "sha512": "41a59c220471a8475076126a5b80c972db07e870a6a39bc7c58d24ac7497e2332d3aa7f30be76a0c6b8733cedbbb81fc2417a26d6c7b8c5cfe87aff80bcc00e5",
+        "dest-filename": "@rollup__rollup-openbsd-x64-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-openharmony-arm64/-/rollup-openharmony-arm64-4.60.3.tgz",
+        "sha512": "01a5f04af522dd020fb6ba00530d6de721c6232a8a117c07e78594a1c168959869183aee25cb3c73ec4f343467e17890b12ecc1309d8b075b69743012c33245a",
+        "dest-filename": "@rollup__rollup-openharmony-arm64-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-win32-arm64-msvc/-/rollup-win32-arm64-msvc-4.60.3.tgz",
+        "sha512": "eb92c028cfdb0160ea28d11e94795c1ef9b657e55f6fc0ba20d1714174470af695375ac97f0af836f74fe05cb351a2ea59f68219a69d7fa51b4e6f3125e61f12",
+        "dest-filename": "@rollup__rollup-win32-arm64-msvc-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-win32-ia32-msvc/-/rollup-win32-ia32-msvc-4.60.3.tgz",
+        "sha512": "1043368328411793059c8eaf30a757d4b028b04eb6ed1181cc8a0631d2e5a0f6645eb50dd0292a82bd908bcf89df38a9ffc35556ba37fc58c1fad8e16548141c",
+        "dest-filename": "@rollup__rollup-win32-ia32-msvc-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.60.3.tgz",
+        "sha512": "13911be47fc3a716a85c7fbe424bf6f1171425ba0ca2999d0d400b05ccef1cc7fb84d23168366ac18e652b5d942b504769c4a6beea681161aefa7f7ddd9d32d4",
+        "dest-filename": "@rollup__rollup-win32-x64-gnu-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.60.3.tgz",
+        "sha512": "84fb7f6e02f9704f90a7efd33c706aa6d70080fce08f8ea63dc83fd7accd5266d09348fe98e11057ff8baaef1046d0d5dc493de50e85785213a6e865e8e4ec00",
+        "dest-filename": "@rollup__rollup-win32-x64-msvc-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@sveltejs/acorn-typescript/-/acorn-typescript-1.0.9.tgz",
+        "sha512": "955257eaa120b3fe0339c453a68e7ab662b354fb685806956cbe217ceeedecd57097d0005f3411e9c8a17ac5b506634c3e5f9b2ba76b7aedac38a04fd90f4220",
+        "dest-filename": "@sveltejs__acorn-typescript-1.0.9.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@sveltejs/vite-plugin-svelte-inspector/-/vite-plugin-svelte-inspector-5.0.2.tgz",
+        "sha512": "4d9cd14dc12d65f7c809202864690f4a5e84b6c8f6b68ace56bc7a530d0aa57c6b79cf4683a8c5590eb4437f8b98d19f652c4744264beef5d56485a6b95e7422",
+        "dest-filename": "@sveltejs__vite-plugin-svelte-inspector-5.0.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@sveltejs/vite-plugin-svelte/-/vite-plugin-svelte-6.2.4.tgz",
+        "sha512": "a2efdde75412753c8ddba0fb87a752a6eb0029a66402218ce79fc02988bef40199c3babce611256e32b7904cb35c784b4a7448487398cd581eeb1d23459ec35c",
+        "dest-filename": "@sveltejs__vite-plugin-svelte-6.2.4.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/api/-/api-2.11.0.tgz",
+        "sha512": "ec28a760e0e1932f6598edb7c479d416fd17b78ddf6ed58ccb165c2dc44194591c8172ae122ac1bc7a66b49f3d60c87278672adb45ae738ec56b85e3ca78b2c0",
+        "dest-filename": "@tauri-apps__api-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-darwin-arm64/-/cli-darwin-arm64-2.11.0.tgz",
+        "sha512": "51f31e0cd96020fdb9dab9bf2924eebbcc876ad3ee6b94e3b541147fe8f223357004d70897b63091da5f8fe7b98d5560dc47c24e9fb8830b8bd5d369805f1c96",
+        "dest-filename": "@tauri-apps__cli-darwin-arm64-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-darwin-x64/-/cli-darwin-x64-2.11.0.tgz",
+        "sha512": "958d7e68f960c8c37bbe08ed09d437f963837d991e6c07319eb0ab3b41e3a83a4a49789e0e4ac96e29aa79aa0ce11c214d2ac22d11df558898adf139135df5b6",
+        "dest-filename": "@tauri-apps__cli-darwin-x64-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-linux-arm-gnueabihf/-/cli-linux-arm-gnueabihf-2.11.0.tgz",
+        "sha512": "e6e08fd00bac80ddcdaca0bc12992e2708de93593ca447df05dba0252a573decbf4066cf11bf2f679e369ff8222769993e33129650e47611b64080e9058e0fa5",
+        "dest-filename": "@tauri-apps__cli-linux-arm-gnueabihf-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-linux-arm64-gnu/-/cli-linux-arm64-gnu-2.11.0.tgz",
+        "sha512": "9680cfaad4473126c872b1f65417781a01e842517b8c99eb663eccc40da58f5722c52fe31203003c5aa3f3753a5af8deb5ee077d8a656c4fe00a948589f03d8f",
+        "dest-filename": "@tauri-apps__cli-linux-arm64-gnu-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-linux-arm64-musl/-/cli-linux-arm64-musl-2.11.0.tgz",
+        "sha512": "0ed484f1906507d1fe2fe78791f6779b2b74d04544c800777b8d63b841e8136a93f3c7e056526fcabc1af5265873fc53c024bd4e798af91f38b6983e66c020ed",
+        "dest-filename": "@tauri-apps__cli-linux-arm64-musl-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-linux-riscv64-gnu/-/cli-linux-riscv64-gnu-2.11.0.tgz",
+        "sha512": "e507604b82c3fa49ed0a52356a3d899b08d6dfc2e8b0d5f1c027bcbe2207130a98216b8c3dd34421abbafdc2e8808dfc633c7d0e77c23d17c458bc88fb9962f1",
+        "dest-filename": "@tauri-apps__cli-linux-riscv64-gnu-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-linux-x64-gnu/-/cli-linux-x64-gnu-2.11.0.tgz",
+        "sha512": "e54ca73d7a3766af6486355d01b0fe62881e2e5b5d55478e6a1da2a1220cdedbba1fbc18f6f332eab806261bfdaf947c6579a4f46b6d322a6976a6095ab9cb9c",
+        "dest-filename": "@tauri-apps__cli-linux-x64-gnu-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-linux-x64-musl/-/cli-linux-x64-musl-2.11.0.tgz",
+        "sha512": "08dcfb7c76c0a73d59ca186aef78ed1a7f49aa034457f9485a74e7528ea1eae8f0fa61ec4e690bb33bc948cf16e8905a0e33694d316bfd148da152f914cc1c4e",
+        "dest-filename": "@tauri-apps__cli-linux-x64-musl-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-win32-arm64-msvc/-/cli-win32-arm64-msvc-2.11.0.tgz",
+        "sha512": "2be6ebf955d9f97c749fff45756a21a56e5482afb615052925272a70f975853c577e1ddf823620b78a80d8d82b8e5268fb364f36b994325f8d2ef9b4b9f12a05",
+        "dest-filename": "@tauri-apps__cli-win32-arm64-msvc-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-win32-ia32-msvc/-/cli-win32-ia32-msvc-2.11.0.tgz",
+        "sha512": "38557eb3730b66777be73974640154e6b88ca462b8c1a50403c643ba28c3b27914d1bb73fe01e1aa1e635653a7f2d872be076d4f75f2a31aa8d3df4c3227c7de",
+        "dest-filename": "@tauri-apps__cli-win32-ia32-msvc-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli-win32-x64-msvc/-/cli-win32-x64-msvc-2.11.0.tgz",
+        "sha512": "01e0d358177670e67a4d7d77dc15aca28f8bbad1bda342517208ccb087cb135dd9ba0a6008cbffd9d25b522046791bdb3ce1a29f90376989ac02b3d557a6521d",
+        "dest-filename": "@tauri-apps__cli-win32-x64-msvc-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tauri-apps/cli/-/cli-2.11.0.tgz",
+        "sha512": "5b959bbaab1bda91c53d38f84da44d2938f9af05e10d284f88b498f53d7ccb8a2e491fcd342a6d00417116c06dc8d4602fa56cd5afeaf4bcdfaaa6331300be27",
+        "dest-filename": "@tauri-apps__cli-2.11.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@tsconfig/svelte/-/svelte-5.0.8.tgz",
+        "sha512": "524367c35fe81447de711f32a721c842e5987643ef1e2c1c43bf2c87eca622262817eb9ce47d5405eb5b8f2a93faf806277a9037a9e1b9c26f897e877ac5ad29",
+        "dest-filename": "@tsconfig__svelte-5.0.8.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz",
+        "sha512": "7561f31dad96a845c8fced44f4e8eba1c313289976992ac4a258752289abbfa53e26e3706875ec5f1f5b2eee601bb05458520dd2c90840943f2f5ac87b1e17eb",
+        "dest-filename": "@types__estree-1.0.8.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@types/node/-/node-24.12.2.tgz",
+        "sha512": "035b2b7b6ea47bb1c322e63f336de777d81f07e9eb9a1b58c8c20d6e3235cc727162d78a47aa92317e7a16c9a331c0dbdd231c8c983906245180e082ff2043d2",
+        "dest-filename": "@types__node-24.12.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/@types/trusted-types/-/trusted-types-2.0.7.tgz",
+        "sha512": "49c68f767d5d41cce06e5d101537933a65471542eddfde17260390368c95859eabdaf2e730b25f04f779dd2079d93ff71b7e95235fe0d8c65a5f47300ee5ec7f",
+        "dest-filename": "@types__trusted-types-2.0.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/acorn/-/acorn-8.16.0.tgz",
+        "sha512": "51527213d32db4eb014080cac35b246fd9c0c10b91e70b860f7fbcd8ae89809966fd8f8a23dda836c30d199098743b15b511d26a4d29715e439e8e7ee2387db3",
+        "dest-filename": "acorn-8.16.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/aria-query/-/aria-query-5.3.1.tgz",
+        "sha512": "67f65e3a0565edb712619feefeb8747cea6f129abffcb66675b917c9ceecc95ce33c085f39af5e6ec7534a31010d4e2fb399c2f7c29f76e8f5b85a34ab2113de",
+        "dest-filename": "aria-query-5.3.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/axobject-query/-/axobject-query-4.1.0.tgz",
+        "sha512": "a888f41bdc196cc18d2e32e68353d3eafda613d007db3967003243ff6b42e84d348609a150e7c407a82b7873c07cb452b9f1ea44e2144e4c3a13e337947d0f4d",
+        "dest-filename": "axobject-query-4.1.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/chokidar/-/chokidar-4.0.3.tgz",
+        "sha512": "420ceef247c1be8f9c038f7ada39cfd4a912e83a29e4d4ba83b4792c5609af86fc51bf783cf417524b02c3d3ef5e87973d145d751342e42d4941447648c1ad9c",
+        "dest-filename": "chokidar-4.0.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz",
+        "sha512": "7989b441606d52b0566561b4777f3a386030d7a67df793e2395a3607b6e35926c779d1a5e5ed1959aabae6438681448d7ac1080e407d2126d383f24af5d84264",
+        "dest-filename": "clsx-2.1.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/colorjs.io/-/colorjs.io-0.5.2.tgz",
+        "sha512": "b70995a22cc45bbca5652377d8e80a757466a35aa0fb04f9ffa0b7c6ee5bf50b16cd21408472e7db177cae8d1d882b0a7c28f545d6933ff9eb716faf02840f23",
+        "dest-filename": "colorjs.io-0.5.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/deepmerge/-/deepmerge-4.3.1.tgz",
+        "sha512": "dec52a6cc11cefb5eaa5d34eec547246883e796de987e19809b8feacafae63244cbb0b15cb4acc895b4f9fe40994a16f58fff53d8a5aa6a627d0c7b6927167f8",
+        "dest-filename": "deepmerge-4.3.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz",
+        "sha512": "06d8f604e38ef37a375b21f9f5ef0c817b3111055c6ab9143a9118aee6c1d2eaf09cdd74c90dfae2bb22072535d67665a966199b4e62fe87fb8a8e26ce2841b5",
+        "dest-filename": "detect-libc-2.1.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/devalue/-/devalue-5.8.0.tgz",
+        "sha512": "db303da4512c9e9eef58165b5c5e4902002ad1fb1422dff55cf6d1880991577969ff60b7ba9cc7fac0038b2cbae9a1428a1a0b12cad01f134ce70d602037ec06",
+        "dest-filename": "devalue-5.8.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.27.7.tgz",
+        "sha512": "231a626d38f25679ab210a396aa3690a0a00080fdd4ca2d39613078a154785d9312b23ced6e041b61ba64f4add1e672c93db8ca272164b49b81658d6cc82e1df",
+        "dest-filename": "esbuild-0.27.7.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/esm-env/-/esm-env-1.2.2.tgz",
+        "sha512": "129c6bbfe36bfc268be1970518f24860b585a26f98795d43a8c2c726811df52611c4d6da16bb81c1f117fe49075097f9e63dbe4d46e60dc9ae8a56cfd539971c",
+        "dest-filename": "esm-env-1.2.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/esrap/-/esrap-2.2.6.tgz",
+        "sha512": "58dd1c947b746b89b30bbf34501555069b23e2f4928ce14d45dd968d8b5db81f4778ac66d6c8c730d5302c41d58c8dc5742403fc7bab833f5fb5b284ccfefd3b",
+        "dest-filename": "esrap-2.2.6.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz",
+        "sha512": "b486d8b596ee70eb340511aa3c992c84951874bf920c7edd54cf208f2f84469dd60148cb105244fb4da46a7c87b708d63a7c2b298062c0098cd29e242c90275e",
+        "dest-filename": "fdir-6.5.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
+        "sha512": "e71a037d7f9f2fb7da0139da82658fa5b16dc21fd1efb5a630caaa1c64bae42defbc1d181eb805f81d58999df8e35b4c8f99fade4d36d765cda09c339617df43",
+        "dest-filename": "fsevents-2.3.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz",
+        "sha512": "1329094ff4352a34d672da698080207d23b4b4a56e6548e180caf5ee4a93ba6325e807efdc421295e53ba99533a170c54c01d30c2e0d3a81bf67153712f94c3d",
+        "dest-filename": "has-flag-4.0.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/immutable/-/immutable-5.1.5.tgz",
+        "sha512": "b7bc5c9b6b22c3e86550cebc23e50438afb3f3847398de7d6acf4367b3f5974f7de03294595ed45c1310655c5aa0c49143e3c165b1c23a806dedadb0c4e32df8",
+        "dest-filename": "immutable-5.1.5.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz",
+        "sha512": "49b29b00d90deb4dd58b88c466fe3d2de549327e321b0b1bcd9c28ac4a32122badb0dde725875b3b7eb37e1189e90103a4e6481640ed9eae494719af9778eca1",
+        "dest-filename": "is-extglob-2.1.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz",
+        "sha512": "c5e9526b21c7dfa66013b6568658bba56df884d6cd97c3a3bf92959a4243e2105d0f7b61f137e4f6f61ab0b33e99758e6611648197f184b4a7af046be1e9524a",
+        "dest-filename": "is-glob-4.0.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/is-reference/-/is-reference-3.0.3.tgz",
+        "sha512": "8b1909a2a42f00ff3c13ac0bc9d2c61aa089b2b1549eaa07e879da73307c5e60c7d6869653ec71769b6f8a44e068486d679dcacba617881b942365972cc0b08f",
+        "dest-filename": "is-reference-3.0.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/locate-character/-/locate-character-3.0.0.tgz",
+        "sha512": "496d77c2cec18da789ea9ed0e823b69dc85b6047375f727a5ab9934c3b68ef230fa954994d4c98e538db89df806fc80b9c04edca062d8832091904519f664e88",
+        "dest-filename": "locate-character-3.0.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz",
+        "sha512": "bddd85e1853211728670b1e8abe4c4c828f1b9e49e1e7171cb28cda7cd328345d5e2f5219c37abfe5bef96a33f6ab0796d740de4adbfde88a7c82472c7c4f609",
+        "dest-filename": "magic-string-0.30.21.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/mri/-/mri-1.2.0.tgz",
+        "sha512": "b73cec91bddb1bc2ef606145fe60d3a6ade3a48e90f707372c49816a086ef83742b2c77515a90dec17348553661321aad5bab74607e409bddc9902e934f3aba0",
+        "dest-filename": "mri-1.2.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.12.tgz",
+        "sha512": "641f511ffdfdaa9ab956ee98f8d99468585047aa69f8cd97b7be970671300da19c540aa196fc6b9770766ca4b90f7347dd047beafdda4ab29a17f2a2cbb944b5",
+        "dest-filename": "nanoid-3.3.12.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.1.1.tgz",
+        "sha512": "e66ddbb32ae3156135c5fee7cfb61774de2e76756d5caebf61f827e6a9da84be9b0a47f6c8ab789379ee4ca02d4f8af7206f09351da772c20c759b80cc98c741",
+        "dest-filename": "node-addon-api-7.1.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/obug/-/obug-2.1.1.tgz",
+        "sha512": "b93a85f4cb8fada010f88b273dfdfae911b870ff51b548bb30b3b537728473ec1bd1aeb22a978bd259a4d880758d8e4a1cf0254dce93fc945d0bf62ac4737091",
+        "dest-filename": "obug-2.1.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+        "sha512": "c5c787dac9e1b5be4cf658aa0ec984c39ea57b7efa993664117fe311bfd1c4d1727a036e97b78db250973fd1438ff2dcbb45fc284c8c71e3f69eda5a1eb0c454",
+        "dest-filename": "picocolors-1.1.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.4.tgz",
+        "sha512": "40ff3c0402af31a9bfdcdc47eaf8f6a36d51e8c8f165401dea7970012fe99c6bcdf4854ba1c2c7c46608cc5860e9f510fb9b61e8fe1dbf8796f635f70d2223ec",
+        "dest-filename": "picomatch-4.0.4.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/postcss/-/postcss-8.5.14.tgz",
+        "sha512": "4a848be3e39212d47df4b1c56508892e44f9f42e41d5a9863b53734f08fb4d3d6a0948143ba8713afce4398c43faf32b5c13375c920ace892811176a42afd99a",
+        "dest-filename": "postcss-8.5.14.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/readdirp/-/readdirp-4.1.2.tgz",
+        "sha512": "18387090b7f2c162f6b3abc48f286b8be79799f1fa8f52fb244dbb5a1a8b798ce887f0370c16981848f61ff1c56429ff90c7e29bbdc55f11094f0d3a5adc50c2",
+        "dest-filename": "readdirp-4.1.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/rollup/-/rollup-4.60.3.tgz",
+        "sha512": "a4040af476a513ce104a6e0fa3712658864f7771678e44a156488c973d62962816624590ef01d87753c5fd3ed06794d5483eae493a27e6005531233825f055f8",
+        "dest-filename": "rollup-4.60.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/rxjs/-/rxjs-7.8.2.tgz",
+        "sha512": "76129ff74dd4fcf41963a6e834db4019d59b1bce5601b8d3ff5c58a19202ec5018d3259aa4e05056c56b0e5e7c5bcebffded55a4c341b5157831a5df74cc9214",
+        "dest-filename": "rxjs-7.8.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sade/-/sade-1.8.1.tgz",
+        "sha512": "c5a9770995f55e5a3f938029c0216b1d50028bd7c1a89ed5fa6c2106cb9fff520e29b072d3df057b1f966bfe5032e6f0d3da5267fbbc118f0f5a07af26c5e9d4",
+        "dest-filename": "sade-1.8.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-all-unknown/-/sass-embedded-all-unknown-1.99.0.tgz",
+        "sha512": "a8f2111bc5218e8ebf38ac802a2c539f0325893cfeb7d2ba0ee9349b1e73f8aee7d13b37f0d489cf6b230e773b700ffc57d2dbdead3d1f7f1d67508bc03facb3",
+        "dest-filename": "sass-embedded-all-unknown-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-android-arm/-/sass-embedded-android-arm-1.99.0.tgz",
+        "sha512": "107bc9d02eff56e3fbf10afa7fc8085155260aa228ac4429c36ca9ddcb3748c834d99bae9a58635ef9137050711e615d151db7bd3364d569e163a412795d6715",
+        "dest-filename": "sass-embedded-android-arm-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-android-arm64/-/sass-embedded-android-arm64-1.99.0.tgz",
+        "sha512": "7cd1e17673f6df2aaa89e09b01dca6e0de3b025792c236cdb7a398218c780dd00219db44463401e22397fd368ab16d37e0cba97c5ed28e70002bcc3b3ed95db6",
+        "dest-filename": "sass-embedded-android-arm64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-android-riscv64/-/sass-embedded-android-riscv64-1.99.0.tgz",
+        "sha512": "e33a83151be01834cbe6f4c7b88851c54a571688740b2ec69b9630935f4049df127adb66775e1874f4593e63317e04b5187dbdd8fa1f5757ead627e248425607",
+        "dest-filename": "sass-embedded-android-riscv64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-android-x64/-/sass-embedded-android-x64-1.99.0.tgz",
+        "sha512": "524e7793f74662dd3846338be2016367467d0c7f432a1f0803c5ac5d490daacc5eac0ca0a32df3a91052db39e07c4f4ada388e33ceeafb5475a7cee8af2f6841",
+        "dest-filename": "sass-embedded-android-x64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-darwin-arm64/-/sass-embedded-darwin-arm64-1.99.0.tgz",
+        "sha512": "bbad7fed4dc818baa83ba80bf801de880b654cf17024ad7ef7ae14f20a78e59374873875cab0117f93b59a2bd7bfc36736026f6c6db05896e23593f4946fe54e",
+        "dest-filename": "sass-embedded-darwin-arm64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-darwin-x64/-/sass-embedded-darwin-x64-1.99.0.tgz",
+        "sha512": "8ff92493f35c5dd21a99e2decd27d78e00a206455c03e1bad005eb5fbebcff78349a22b583b33d763ef13a109bd62effc107a2108debc362cbb8eeb7c51227e0",
+        "dest-filename": "sass-embedded-darwin-x64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-linux-arm/-/sass-embedded-linux-arm-1.99.0.tgz",
+        "sha512": "778223259ad7dbe030076602cb52724b0769b4910234ffd67c040b525f2dc48de46bcfdddd3508d79e46b5e967a195248a8db5d4fc08785bef01e67d4573d09f",
+        "dest-filename": "sass-embedded-linux-arm-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-linux-arm64/-/sass-embedded-linux-arm64-1.99.0.tgz",
+        "sha512": "6ed35c16922d701e7a2f8d27f210de2fbb1148c2c35d0e7a9c1e61d9d79d749c759fad2ba4a4849499a4683187b6992b63e093b43455d056438c779325d7587b",
+        "dest-filename": "sass-embedded-linux-arm64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-linux-musl-arm/-/sass-embedded-linux-musl-arm-1.99.0.tgz",
+        "sha512": "da0bc73aea60230df2b5ab574f89c5528c3bd4b15bb8e64f1301be1d4cdc3500c7f2e7b8133f1caf4defb2fe4c0efde522338a717c03bd60fdf34b75f0cc24a1",
+        "dest-filename": "sass-embedded-linux-musl-arm-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-linux-musl-arm64/-/sass-embedded-linux-musl-arm64-1.99.0.tgz",
+        "sha512": "1e2d9bb7f22b3393f81412b3e847070259e2c1fa68cfd9a74ddbd2779f32f9abc0dd200d33beaea489007526b203c646c322f7819a24aeed402833c5f6524337",
+        "dest-filename": "sass-embedded-linux-musl-arm64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-linux-musl-riscv64/-/sass-embedded-linux-musl-riscv64-1.99.0.tgz",
+        "sha512": "98aa86bd5689f6b1ccab266c1749229107b834ed1fe28b1bebbf97ea72e10625432afc9acd01c9df3250ade35e7c8137eb22f6b231c8725481fff329af36900e",
+        "dest-filename": "sass-embedded-linux-musl-riscv64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-linux-musl-x64/-/sass-embedded-linux-musl-x64-1.99.0.tgz",
+        "sha512": "86e86038c98e737d2bec21fba9b45b4fd2dead21064a75ae4b809834eb24afd06f35e429e1d227785b9f351199ee190e03150cf03825c4864937f732013f7913",
+        "dest-filename": "sass-embedded-linux-musl-x64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-linux-riscv64/-/sass-embedded-linux-riscv64-1.99.0.tgz",
+        "sha512": "99ebc53c8140561ac7f744c789fc4b7ce9ed1661ed70428e71d5a77a9da02745f80d5bdae008952119507bfef0f49171e7e8270d1135a1a249933b8552e619b0",
+        "dest-filename": "sass-embedded-linux-riscv64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-linux-x64/-/sass-embedded-linux-x64-1.99.0.tgz",
+        "sha512": "f64ec89142ea219742215b7831ba2bcadeaf37c3239a6dc4848d4fde60a5539cb98b7c0b2b91310b771b556934e3b2ac203fdfbc1d512ec96a8215c9c79068c4",
+        "dest-filename": "sass-embedded-linux-x64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-unknown-all/-/sass-embedded-unknown-all-1.99.0.tgz",
+        "sha512": "3fb331894b4bfd7cc6a373d7d02681f2534d1052d058a8a43c0f296cacadc7d6422d948392dd8d25c7406db941feca8cb38015dc42b635a755f2b23f762ab7c6",
+        "dest-filename": "sass-embedded-unknown-all-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-win32-arm64/-/sass-embedded-win32-arm64-1.99.0.tgz",
+        "sha512": "f30869b16ed2fae3bc400a4a7d0b9cdfa9b73fd1084b36d564e802efd828a1be2a1b2d3dbbc1b3feb62fc3c875a6b2434a396da471a13b3044e8b0f3ed6bf357",
+        "dest-filename": "sass-embedded-win32-arm64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded-win32-x64/-/sass-embedded-win32-x64-1.99.0.tgz",
+        "sha512": "8a9b8ebf54762b83077ae0840191a9b946c08266b881bd2c75a732ad38c9b4c3b2fce63d52f59f565c04add074f4a224a787cf0e94090c97ef60de9b0bc8de36",
+        "dest-filename": "sass-embedded-win32-x64-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass-embedded/-/sass-embedded-1.99.0.tgz",
+        "sha512": "805fe3b91d5a5f4da564792fc31745f3449aa6441e8367deb680c5ea021090d6d2c39604505b29324c864e33e38194a0207b99a72f96cf83e579b2a72d732376",
+        "dest-filename": "sass-embedded-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sass/-/sass-1.99.0.tgz",
+        "sha512": "9205b5dcce780d407b22c2113392ef264365a47f9684ca68a1471a5861404641754dcf36bfd9885a409b0987fe301be92140527923938a5a598c43ebd95604e9",
+        "dest-filename": "sass-1.99.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz",
+        "sha512": "51758c2a12cec1529bef6f0852d40f5f17d853ebac7726ed52b2bff2e184f0240cbeb84ea70bf30c1c23d108522fb31073bbc8b084811bc550f3e203431a5f40",
+        "dest-filename": "source-map-js-1.2.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/supports-color/-/supports-color-8.1.1.tgz",
+        "sha512": "3295043763a876d533c6f29097bd9c505ed14391221ec1af4ac546d226bd73945b5862f6088e02ec4a4f4bc513048a659e5cd988db95e7ac3e16e371cb7b72d9",
+        "dest-filename": "supports-color-8.1.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/svelte-check/-/svelte-check-4.4.8.tgz",
+        "sha512": "ebb69d7e0068c7978d48d22f208c20162cca19d711ac6a6232834eda86c7718b8bcfb8936bc5e09bf3465379ed3059cd9bc2b582b14e206e8784c2d7fef70df3",
+        "dest-filename": "svelte-check-4.4.8.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/svelte/-/svelte-5.55.5.tgz",
+        "sha512": "dae0acfcb67dbacf8092d77360933c39cc50f2a9cf4b592968eeecc864ff3203bee90af561b97e4ea3eafbdeeeecf1ea9a6325c9ee59928c9738dcb99a38c06f",
+        "dest-filename": "svelte-5.55.5.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sync-child-process/-/sync-child-process-1.0.2.tgz",
+        "sha512": "f250feb762abad2709ffb297092c9f853dff851abbf2b0b4c0116a3495efde66729fa856db2a4cd39266952beda916deaba8ea03de281dbc40af6bd8b09f2f0c",
+        "dest-filename": "sync-child-process-1.0.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/sync-message-port/-/sync-message-port-1.2.0.tgz",
+        "sha512": "80043daab50dfd40b2a47b4615b6deed173f7fd6f33bcf08c2b1bc4c3a3f68c2800292b20fa1375b80a6d047e17c16fa67a48ab79f6d4c24df0fe9f5c6602f32",
+        "dest-filename": "sync-message-port-1.2.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.16.tgz",
+        "sha512": "a67f7d561a0009847c9c51e1c6a8b1faebec6d78a77806ac5a6e688d7a0df311302b929ddff4eb84d9f5c01cae0f9d94c5644bcbca6efa444c9e2122e84abd66",
+        "dest-filename": "tinyglobby-0.2.16.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz",
+        "sha512": "a0916ef781d06fe29576e49440bef09e99aa9df98bb0e03f9c087a6fa107d30084a0ad3f98f79753a737c0a0d5f373243ae1cf447b525ca294f7d2016b34bfdb",
+        "dest-filename": "tslib-2.8.1.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+        "sha512": "8e5d6f6733c38a72ebf5e52ddc9feded5e8580d130f508ef04f772b33f4a7d00c3e357d0ac2d98e2f290762694a454f86d795bd511e12e9a7cc2d9ba3394e04b",
+        "dest-filename": "typescript-5.9.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/undici-types/-/undici-types-7.16.0.tgz",
+        "sha512": "673f9a6564a3f0b13ace8c43fb1ae387855f9081bc61ae8bbd8919aad5101893d98d8979df2a42694c16aa8ede234c7ae8a046791a3e9a504490c49e499dfc37",
+        "dest-filename": "undici-types-7.16.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/varint/-/varint-6.0.0.tgz",
+        "sha512": "7171085ba71faf5e6516fe7ade4e06b95b96fdf8b08e49f2b43dfb8c838b49d496b8e23a5a73bfa0ac263f61504d4da5d352cff3f3394d2009a7351a19edee5a",
+        "dest-filename": "varint-6.0.0.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/vite/-/vite-7.3.2.tgz",
+        "sha512": "05bcb734eb276b68ec8df2d538729eb3cb06c209784d3d04eafbe96209c0603205fed89eecc45a16d8662ae1f1d4d4978e24ee7971f7768f3414c420bc492d46",
+        "dest-filename": "vite-7.3.2.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/vitefu/-/vitefu-1.1.3.tgz",
+        "sha512": "b9be28907ed9e4a2e36fa843ca3aab197a96b56be861d5372069bf368ae98079dc2a82d309f4486ef961066eebd18b2d21a411625a78c846c5a8370a4b35d24a",
+        "dest-filename": "vitefu-1.1.3.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "file",
+        "url": "https://registry.npmjs.org/zimmerframe/-/zimmerframe-1.1.4.tgz",
+        "sha512": "079f0d18112873c63d31658240697f82af710427b822228cd1adb1ec665d40a396e44c6bf12d56db827a3a03359e32bcc42446bc02482ff3315c77fa4a499029",
+        "dest-filename": "zimmerframe-1.1.4.tgz",
+        "dest": "flatpak-node/pnpm-tarballs"
+    },
+    {
+        "type": "inline",
+        "contents": "from __future__ import annotations\n\nimport base64\nimport contextlib\nimport hashlib\nimport json\nimport os\nimport re\nimport sys\nimport tarfile\nimport time\n\n_SANITIZE_RE = re.compile(r'[\\\\/:*?\"<>|]')\n_MAX_LENGTH_WITHOUT_HASH = 120\n\n\ndef populate_store(manifest_path: str, tarball_dir: str, store_dir: str) -> None:\n    with open(manifest_path, encoding='utf-8') as f:\n        manifest = json.load(f)\n\n    store_version = manifest['store_version']\n    packages = manifest['packages']\n\n    store = os.path.join(store_dir, store_version)\n    os.makedirs(os.path.join(store, 'files'), exist_ok=True)\n    os.makedirs(os.path.join(store, 'index'), exist_ok=True)\n\n    now = int(time.time() * 1000)\n\n    for tarball_name, info in packages.items():\n        tarball_path = os.path.join(tarball_dir, tarball_name)\n        if not os.path.isfile(tarball_path):\n            raise FileNotFoundError(tarball_path)\n\n        _process_tarball(\n            tarball_path=tarball_path,\n            pkg_name=info['name'],\n            pkg_version=info['version'],\n            integrity_hex=info['integrity_hex'],\n            store=store,\n            now=now,\n            tarball_url=info.get('tarball_url'),\n            store_version=store_version,\n        )\n\n\ndef _process_tarball(\n    *,\n    tarball_path: str,\n    pkg_name: str,\n    pkg_version: str,\n    integrity_hex: str,\n    store: str,\n    now: int,\n    tarball_url: str | None = None,\n    store_version: str = 'v3',\n) -> None:\n    index_files: dict[str, dict[str, object]] = {}\n    real_pkg_name = pkg_name\n    real_pkg_version = pkg_version\n\n    with tarfile.open(tarball_path, 'r:gz') as tf:\n        for member in tf.getmembers():\n            if not member.isfile():\n                continue\n            fobj = tf.extractfile(member)\n            if fobj is None:\n                continue\n            data = fobj.read()\n\n            if member.name.endswith('package.json') and member.name.count('/') <= 1:\n                with contextlib.suppress(ValueError, TypeError, UnicodeDecodeError):\n                    pkg_data = json.loads(data.decode('utf-8'))\n                    if isinstance(pkg_data, dict):\n                        if 'name' in pkg_data and isinstance(pkg_data['name'], str):\n                            real_pkg_name = pkg_data['name']\n                        if 'version' in pkg_data and isinstance(\n                            pkg_data['version'], str\n                        ):\n                            real_pkg_version = pkg_data['version']\n\n            digest = hashlib.sha512(data).digest()\n            file_hex = digest.hex()\n            is_exec = bool(member.mode & 0o111)\n\n            cas_dir = os.path.join(store, 'files', file_hex[:2])\n            cas_name = file_hex[2:] + ('-exec' if is_exec else '')\n            cas_path = os.path.join(cas_dir, cas_name)\n            if not os.path.exists(cas_path):\n                os.makedirs(cas_dir, exist_ok=True)\n                with open(cas_path, 'wb') as out:\n                    out.write(data)\n                if is_exec:\n                    os.chmod(cas_path, 0o755)\n\n            rel_name = member.name\n            if '/' in rel_name:\n                rel_name = rel_name.split('/', 1)[1]\n\n            b64 = base64.b64encode(digest).decode()\n            index_files[rel_name] = {\n                'checkedAt': now,\n                'integrity': f'sha512-{b64}',\n                'mode': member.mode,\n                'size': len(data),\n            }\n\n    index_data = {\n        'name': real_pkg_name,\n        'version': real_pkg_version,\n        'requiresBuild': False,\n        'files': index_files,\n    }\n\n    idx_prefix = integrity_hex[:2]\n    idx_rest = integrity_hex[2:64]\n    pkg_id = _SANITIZE_RE.sub('+', f'{pkg_name}@{pkg_version}')\n    idx_dir = os.path.join(store, 'index', idx_prefix)\n    os.makedirs(idx_dir, exist_ok=True)\n    idx_path = os.path.join(idx_dir, f'{idx_rest}-{pkg_id}.json')\n    with open(idx_path, 'w', encoding='utf-8') as out:\n        json.dump(index_data, out)\n\n    # For tarball-URL packages, also create an index entry keyed by the URL hash\n    # this is how pnpm looks up tarball deps without integrity\n    if tarball_url:\n        if store_version == 'v3':\n            url_hash = hashlib.sha256(tarball_url.encode()).hexdigest()\n            url_idx_prefix = url_hash[:2]\n            url_idx_rest = url_hash[2:64]\n            url_idx_dir = os.path.join(store, 'index', url_idx_prefix)\n            os.makedirs(url_idx_dir, exist_ok=True)\n            url_idx_path = os.path.join(url_idx_dir, f'{url_idx_rest}-{pkg_id}.json')\n            with open(url_idx_path, 'w', encoding='utf-8') as out:\n                json.dump(index_data, out)\n        else:\n            url_dir_name = re.sub(r'[:/]', '+', tarball_url)\n            if (\n                len(url_dir_name) > _MAX_LENGTH_WITHOUT_HASH\n                or url_dir_name != url_dir_name.lower()\n            ):\n                url_dir_name = f'{url_dir_name[: _MAX_LENGTH_WITHOUT_HASH - 33]}_{hashlib.sha256(url_dir_name.encode()).hexdigest()[:32]}'\n            url_idx_dir = os.path.join(store, url_dir_name)\n            os.makedirs(url_idx_dir, exist_ok=True)\n            url_idx_path = os.path.join(url_idx_dir, 'integrity.json')\n            with open(url_idx_path, 'w', encoding='utf-8') as out:\n                json.dump(index_data, out)\n\n\nif __name__ == '__main__':\n    if len(sys.argv) != 4:\n        print(\n            f'Usage: {sys.argv[0]} <manifest.json> <tarball-dir> <store-dir>',\n            file=sys.stderr,\n        )\n        sys.exit(1)\n    populate_store(sys.argv[1], sys.argv[2], sys.argv[3])\n",
+        "dest-filename": "populate_pnpm_store.py",
+        "dest": "flatpak-node"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"packages\":{\"@bufbuild__protobuf-2.12.0.tgz\":{\"integrity_hex\":\"07f5e509a1483fc2cec33a3e6f3e6e17301362891cc0229072086a9e57f04a6339797fea4e4bc30670cfb3e817b57fd1ca3c49e0346290409c3c96f200b03c14\",\"name\":\"@bufbuild/protobuf\",\"version\":\"2.12.0\"},\"@esbuild__aix-ppc64-0.27.7.tgz\":{\"integrity_hex\":\"10a5f74309a1cf578c74426892100baf46220f496140dc03aa43d8c8f8624b02ab87bff82918d0734e2c67c75bfb90d55676752e66cd0c8d6e00c3c45019d03e\",\"name\":\"@esbuild/aix-ppc64\",\"version\":\"0.27.7\"},\"@esbuild__android-arm-0.27.7.tgz\":{\"integrity_hex\":\"8db3d7bc1e188f6c8157b1d47c4d8a1dee06257e75429942375a466d88efb320996d09a27acdbd12825b90473ebd8b94e68e3901f427dfbbd99725f2e1827c45\",\"name\":\"@esbuild/android-arm\",\"version\":\"0.27.7\"},\"@esbuild__android-arm64-0.27.7.tgz\":{\"integrity_hex\":\"eb674f647a485f3bc285fbdf2c9a30deae5d0ed88d324c224733f295209fae22ef65eab46b56d60a1ac6c7f05b51b3f03abb1628c9fc89d4a5964973072f9d81\",\"name\":\"@esbuild/android-arm64\",\"version\":\"0.27.7\"},\"@esbuild__android-x64-0.27.7.tgz\":{\"integrity_hex\":\"c7956930e0e77950dbef43d85765503a621452206d6370f798f046f0dc559390a882779886447b326337c91fee31d2132eb0b59a5fcd575ae3e1b309bb2f4c0a\",\"name\":\"@esbuild/android-x64\",\"version\":\"0.27.7\"},\"@esbuild__darwin-arm64-0.27.7.tgz\":{\"integrity_hex\":\"e6572476a7ae04f94a530be80972202360fdfc00663eadd1769ec87cbef4dfddd881a012b7bb5b8eedc073e78f562dca0c7e8dd91a9e3df1e75e4683b58f5f93\",\"name\":\"@esbuild/darwin-arm64\",\"version\":\"0.27.7\"},\"@esbuild__darwin-x64-0.27.7.tgz\":{\"integrity_hex\":\"ad89d7aca717b93ed9f962f92bdf348d515dbd52a1087854c2277e743610a47faabbe4de7dca2688c009a48882d84337463b6ad2c3b74ad315ffedf0dcccb2a9\",\"name\":\"@esbuild/darwin-x64\",\"version\":\"0.27.7\"},\"@esbuild__freebsd-arm64-0.27.7.tgz\":{\"integrity_hex\":\"078f0fa9e0ac1203adccc13619b34cdaba14dbd00c4ee38837dd5db0c3b7d2df98762b37cffdcd8288f98619ec3924b03734bee89a69a96b2e853a7a13cda5db\",\"name\":\"@esbuild/freebsd-arm64\",\"version\":\"0.27.7\"},\"@esbuild__freebsd-x64-0.27.7.tgz\":{\"integrity_hex\":\"8ce0432b95c48c0e26e4824addba40405f7f2de96efd9f5971d85344b7f871a8e507ef151211454635a07f2dccd4ee2b3b6190fdbd9d2f00941a9885fde01335\",\"name\":\"@esbuild/freebsd-x64\",\"version\":\"0.27.7\"},\"@esbuild__linux-arm-0.27.7.tgz\":{\"integrity_hex\":\"4644ff6176014d250ba37f9a7fc21bd32907f2ed8c061e7ba3babf0c0b37953265c95424810be5acf4e78c8cf344f4326afc6d3ed7e0d04a29bc3c88b748f5ac\",\"name\":\"@esbuild/linux-arm\",\"version\":\"0.27.7\"},\"@esbuild__linux-arm64-0.27.7.tgz\":{\"integrity_hex\":\"4593c7068c57b8d9cf40ef6bbe38798dd9119958b392d913ed3083903990d16d92c07227282015f79191baf752bc0ef0e153307c28d488fc038b464ee8d7def4\",\"name\":\"@esbuild/linux-arm64\",\"version\":\"0.27.7\"},\"@esbuild__linux-ia32-0.27.7.tgz\":{\"integrity_hex\":\"180e3c68a364c900db7772ad929958593d74d82e6c9ff1194d8e1744e93138d82bb873d4ef697e816f857c5f2d7f67058de1da45b5a93986bfb91073fd7ab53e\",\"name\":\"@esbuild/linux-ia32\",\"version\":\"0.27.7\"},\"@esbuild__linux-loong64-0.27.7.tgz\":{\"integrity_hex\":\"6b83ceaee34cda85ac0f858abc148428622259017c7d9380b327073ade8906967e24dda7d891fd580bf9e923b2bbd5f922a023a9220f4da264a8df05ed7390e5\",\"name\":\"@esbuild/linux-loong64\",\"version\":\"0.27.7\"},\"@esbuild__linux-mips64el-0.27.7.tgz\":{\"integrity_hex\":\"29a6d3e48e92b62ac67c8cf414c825d48f91d47ef71a9d287cbf40de71b78bf718149cca1e1a2e055e5558ad424a02af55a1b8ab544da424d1d8bb93541ddf23\",\"name\":\"@esbuild/linux-mips64el\",\"version\":\"0.27.7\"},\"@esbuild__linux-ppc64-0.27.7.tgz\":{\"integrity_hex\":\"811b0be31eb0b061c646a86d23e89fa4dfefa4e15342d9dbb2ea54179479613020fb2fe529e9584758576e705dcc38c66cc6235492c94ddd8e16631ec0083095\",\"name\":\"@esbuild/linux-ppc64\",\"version\":\"0.27.7\"},\"@esbuild__linux-riscv64-0.27.7.tgz\":{\"integrity_hex\":\"84bdb92dbc4ed503a7806ceed94e71797b715dc5befc6bcc3777a300da9793167fa29c9201932b73ef4b63f5b28c06a7e35ba7ad1dd8ae6b53b14a704fae889d\",\"name\":\"@esbuild/linux-riscv64\",\"version\":\"0.27.7\"},\"@esbuild__linux-s390x-0.27.7.tgz\":{\"integrity_hex\":\"da4f20a3c61cbb529be3abc47a586ed6fa843fe51e4558f6cd8d694ae3dd82f6dde72900c3cd8baeba36f2f5d4ad19b312c515d0dcc27f9e3201120af2bd1f77\",\"name\":\"@esbuild/linux-s390x\",\"version\":\"0.27.7\"},\"@esbuild__linux-x64-0.27.7.tgz\":{\"integrity_hex\":\"873ce79800cfb7e3a6b18cf0d44137ddc700f873dd22a88246aedc41e2f5265ab681bd7e3b258190c0ab606049facc55cef7b664911579e3db2ccda2108652c4\",\"name\":\"@esbuild/linux-x64\",\"version\":\"0.27.7\"},\"@esbuild__netbsd-arm64-0.27.7.tgz\":{\"integrity_hex\":\"6faa6ab6b41d8a0641c19c409f55296b3122b2fc1a203bdd6cc6e6ae5cbb7034cc167c3ffb7955c7109318eae43d59ec608a2c2495c0b082c6f577104be62eeb\",\"name\":\"@esbuild/netbsd-arm64\",\"version\":\"0.27.7\"},\"@esbuild__netbsd-x64-0.27.7.tgz\":{\"integrity_hex\":\"39f6ad90ba23afa53e58de440d8ba8421b4cfb5c5ca3effa152cc9267b96894c3979572271bc8adddab911e57f4074f5bb2e86a038466c5a69ad4887518820af\",\"name\":\"@esbuild/netbsd-x64\",\"version\":\"0.27.7\"},\"@esbuild__openbsd-arm64-0.27.7.tgz\":{\"integrity_hex\":\"005ba88cc413c40cfbe45a3c89d55caa84161072171516ce7354eb55c15280266d41f49d735457801ded8ce9ff92b44710d501e23d346df1a3ca5da626b537ec\",\"name\":\"@esbuild/openbsd-arm64\",\"version\":\"0.27.7\"},\"@esbuild__openbsd-x64-0.27.7.tgz\":{\"integrity_hex\":\"f80d4d2667ccf16343bf908b550609e4fb21b919bfe1c23a58c6518356f2d46c0f2103c24ecd462c4507c22890193e730ddc8b89133f9751b43efe7882fb4a22\",\"name\":\"@esbuild/openbsd-x64\",\"version\":\"0.27.7\"},\"@esbuild__openharmony-arm64-0.27.7.tgz\":{\"integrity_hex\":\"f8aaef61bfc2f3303d094fe0d2c47ac36441c3b20673927604f9dcddd61ce552711c2485d7234cc535792d0ec6b8ab5e41766db298c56e2b96e7f74e8fb1f863\",\"name\":\"@esbuild/openharmony-arm64\",\"version\":\"0.27.7\"},\"@esbuild__sunos-x64-0.27.7.tgz\":{\"integrity_hex\":\"8a492d221141cd036dfd00f238be7cd2d8bdfb998bfd865e50f294da2bc6b468dd4d8a2acfa8ce6e3ea738c7e1012a52e0653843f0a587542dc5602f71829a98\",\"name\":\"@esbuild/sunos-x64\",\"version\":\"0.27.7\"},\"@esbuild__win32-arm64-0.27.7.tgz\":{\"integrity_hex\":\"ef24616c7bcfa92a51515ed0db456e0f06e35b99083304c7a69b6e53357e000e3a9223f37b967baa0b7a08b08ade9585ac778d7c377554a8323f83be9e0d7b08\",\"name\":\"@esbuild/win32-arm64\",\"version\":\"0.27.7\"},\"@esbuild__win32-ia32-0.27.7.tgz\":{\"integrity_hex\":\"4a6c0a5dee951c8c9961b04b26b84ea0225107f675b5c9339a04cb7c560e7e9300c7adc124468bf44c48f31eefd2800edd987a0ff3a2d60571118af9a1408587\",\"name\":\"@esbuild/win32-ia32\",\"version\":\"0.27.7\"},\"@esbuild__win32-x64-0.27.7.tgz\":{\"integrity_hex\":\"e7a8620093e1c10d51e22fb6d45545ed5f24483e73653747715b9114c5b4867ef9def55f40df31971e2e38f4f8c68187d19fe85404ee47cd808aa4930c8a5a1e\",\"name\":\"@esbuild/win32-x64\",\"version\":\"0.27.7\"},\"@jridgewell__gen-mapping-0.3.13.tgz\":{\"integrity_hex\":\"da492dffb9e227a32010fc45d1b61d43a7ad65a03e7d0bc370b29c921cb5c8840ecdaa0a8c10634a3eb7fda2d58d8137aa146de5dbccfae5327c283a50a0816c\",\"name\":\"@jridgewell/gen-mapping\",\"version\":\"0.3.13\"},\"@jridgewell__remapping-2.3.5.tgz\":{\"integrity_hex\":\"2c8f6effe95a606e03b354c3292256d983eb22571560ec22d9f502eb1078de5b9e0a383157895f7ce0990ad605887e9334e5feb50297c7ded3e082876e1c8711\",\"name\":\"@jridgewell/remapping\",\"version\":\"2.3.5\"},\"@jridgewell__resolve-uri-3.1.2.tgz\":{\"integrity_hex\":\"6d12128022233f6d3fb5b5923d63048b9e1054f45913192e0fd9492fe508c542adc15240f305b54eb6f58ccb354455e8d42053359ff98690bd42f98a59da292b\",\"name\":\"@jridgewell/resolve-uri\",\"version\":\"3.1.2\"},\"@jridgewell__sourcemap-codec-1.5.5.tgz\":{\"integrity_hex\":\"71843ddf5d20aeac6e7966e5f96b885086a251a0dc8fb58eab97d58449633558117ce52163d7f2db34ef7e8a96b2779b87c4a5ef45527056c80af2672ca0743a\",\"name\":\"@jridgewell/sourcemap-codec\",\"version\":\"1.5.5\"},\"@jridgewell__trace-mapping-0.3.31.tgz\":{\"integrity_hex\":\"cf3351f9275048327373c8e869e3fc410a0242bf0db98c76748232b65d507811191c9f6e5ba85e6ecad881bcfc849c1441aa374d608cb667d5f0dbb5b7038b03\",\"name\":\"@jridgewell/trace-mapping\",\"version\":\"0.3.31\"},\"@parcel__watcher-2.5.6.tgz\":{\"integrity_hex\":\"b66999de543101efe4ffeacd9d74116b0278363c4eda1aa238b4c7bd6721b466542e9e11c857a1e9a5385dd3980457b6284d684a1413bf801b94eb3688eacd9d\",\"name\":\"@parcel/watcher\",\"version\":\"2.5.6\"},\"@parcel__watcher-android-arm64-2.5.6.tgz\":{\"integrity_hex\":\"610c524b7e2d3c5ffa646eebfc887dc72fa43ff5b079d88452caa6b5fd1cb825794cf3cac3f3d01d186e794a3a25d78525aa95de9ca39b419d623668b5b46dfc\",\"name\":\"@parcel/watcher-android-arm64\",\"version\":\"2.5.6\"},\"@parcel__watcher-darwin-arm64-2.5.6.tgz\":{\"integrity_hex\":\"67665dae7c325efbef76d4472e6338927c9d21d53d69d3b70f89ffd1c562a45deb462c0ffb7fec7f3a40c00fea2852fa8b532875a69b914ec86e978c06089510\",\"name\":\"@parcel/watcher-darwin-arm64\",\"version\":\"2.5.6\"},\"@parcel__watcher-darwin-x64-2.5.6.tgz\":{\"integrity_hex\":\"1e0bce7f75bd7618ad85cc0e597f6e0d9ca7d655bd47eeed3d9e2cba0f8d1ab188a38464d610172c46dc1f54d04aac6db343585d794e5aa569bd2d52152e1f46\",\"name\":\"@parcel/watcher-darwin-x64\",\"version\":\"2.5.6\"},\"@parcel__watcher-freebsd-x64-2.5.6.tgz\":{\"integrity_hex\":\"bc9562f3277fab327110a1e479e9a1ef0dd8027e91242b58944e073cca159c2a485c4cd2af112b056e5224180a2db5d4dd6748a648c14de50db720559fc4d19e\",\"name\":\"@parcel/watcher-freebsd-x64\",\"version\":\"2.5.6\"},\"@parcel__watcher-linux-arm-glibc-2.5.6.tgz\":{\"integrity_hex\":\"f498987c1ea1e81815e740827dab1f2dffeebce709b24312c1c747d4f1c7f6bbd2d48acdcbccda77a21454f5547e65ebfaef8a9bd23171f30bce074eb9dcfd11\",\"name\":\"@parcel/watcher-linux-arm-glibc\",\"version\":\"2.5.6\"},\"@parcel__watcher-linux-arm-musl-2.5.6.tgz\":{\"integrity_hex\":\"55ede05021b9ee7b94512ca306afcc00cd02cc0aedb883b1b01750f9fb73ea1a3c9fbb358bd13536693fc663f7db7af660bd1238db3512ec2a069daed64e5fc6\",\"name\":\"@parcel/watcher-linux-arm-musl\",\"version\":\"2.5.6\"},\"@parcel__watcher-linux-arm64-glibc-2.5.6.tgz\":{\"integrity_hex\":\"7f683f0d3dcd8463dd066316628c62c6a62bdeffd45dc98b398cb5e81c744ccdb44dc85dbb0af811a09b9b1875df6d53001a8f183a52f03fe080e4da9638a338\",\"name\":\"@parcel/watcher-linux-arm64-glibc\",\"version\":\"2.5.6\"},\"@parcel__watcher-linux-arm64-musl-2.5.6.tgz\":{\"integrity_hex\":\"a9bea768c0c695b0b07612e3ea182854a265da874bdf8cf6b2a902ed9ea4ce2afc6f95bae56603a4b07a474e8a69bbd9760a0723fcf191ee1bdf3474c006c34c\",\"name\":\"@parcel/watcher-linux-arm64-musl\",\"version\":\"2.5.6\"},\"@parcel__watcher-linux-x64-glibc-2.5.6.tgz\":{\"integrity_hex\":\"91b4f9c2f350971ecd6868f33c5bbc9d5216d6b5aa57bf343bb66d923b9668f520a6fd8d305a636044558b45188f59ac64dc82cc695a09612dcdcf9ec633066d\",\"name\":\"@parcel/watcher-linux-x64-glibc\",\"version\":\"2.5.6\"},\"@parcel__watcher-linux-x64-musl-2.5.6.tgz\":{\"integrity_hex\":\"d49445782fa1ed1757c25747cd3b2676d611fcabbc4b294b81353fade32ea9d543ec2b4bc1fd1547516a7a9ad9d1e1d090ed2faac6ef14b5d49989bfb8d28906\",\"name\":\"@parcel/watcher-linux-x64-musl\",\"version\":\"2.5.6\"},\"@parcel__watcher-win32-arm64-2.5.6.tgz\":{\"integrity_hex\":\"dee93279b8dce9e1a5c3dc91b7aefc0f1545eeb8d76ad5a21ef4d7aa98592efa3b682e4d744805b9f5708c57d8e758a36045a95dba85e63b6b2b6ef9cf9d83e1\",\"name\":\"@parcel/watcher-win32-arm64\",\"version\":\"2.5.6\"},\"@parcel__watcher-win32-ia32-2.5.6.tgz\":{\"integrity_hex\":\"937e722e9d59330c1e7b7133fe9c418b971fe00a012985e3d34099f348d4cf987ca6ba62690b2244f290331a0bb2d36ea9edaf47844d3c4004723105ce1133fe\",\"name\":\"@parcel/watcher-win32-ia32\",\"version\":\"2.5.6\"},\"@parcel__watcher-win32-x64-2.5.6.tgz\":{\"integrity_hex\":\"85b42561c0aae5d9405fd431fa415bd051ee7babdb8e57f416b37348a7582b600f51feed19f1b14029368a11111266d1e9931cd0c5400f94485ffe358295334f\",\"name\":\"@parcel/watcher-win32-x64\",\"version\":\"2.5.6\"},\"@rollup__rollup-android-arm-eabi-4.60.3.tgz\":{\"integrity_hex\":\"c77e42356fc03571b7844fc4669454f0c5d7d490cdf3a8416f6c0c180b65b64cfba5ce9cc608e9cb538c31f0e8b0e43eda15aa2246a0fdf1a893561a772f671b\",\"name\":\"@rollup/rollup-android-arm-eabi\",\"version\":\"4.60.3\"},\"@rollup__rollup-android-arm64-4.60.3.tgz\":{\"integrity_hex\":\"c70df1b640c0a483866b27a1a76f91cf8ce299f91a5fae6be2de3b8b2fb29900761b888908105f8f4a20560e63a6f8e99fc5169fffaaf6da6bc6579878da771f\",\"name\":\"@rollup/rollup-android-arm64\",\"version\":\"4.60.3\"},\"@rollup__rollup-darwin-arm64-4.60.3.tgz\":{\"integrity_hex\":\"be8e98e507e9c7bff911a6a62308b45aa5b6fb37e2bac56284a6ad2efb4dd55155cb70f5dee11193fea064b5355221d12fa7c35ea8ff10b21e5511a7bdc4c4d6\",\"name\":\"@rollup/rollup-darwin-arm64\",\"version\":\"4.60.3\"},\"@rollup__rollup-darwin-x64-4.60.3.tgz\":{\"integrity_hex\":\"0fed1019c6610734cdf36c1e3a7b12958ed5efe44c98fb85d4291bc72300184f3e6477948f26fbe99896981942bbffc041038dbf172a45bc194da8d92aa8ee3b\",\"name\":\"@rollup/rollup-darwin-x64\",\"version\":\"4.60.3\"},\"@rollup__rollup-freebsd-arm64-4.60.3.tgz\":{\"integrity_hex\":\"e879ef1c24fb7c3ca3e91d0f87b03ac7c7504bf4b7f0c0a54567832ea73431d7d69318e2bb51d20d8add3e1a9220bce34c80bfa675db6c96e8f9fb7e832ffd85\",\"name\":\"@rollup/rollup-freebsd-arm64\",\"version\":\"4.60.3\"},\"@rollup__rollup-freebsd-x64-4.60.3.tgz\":{\"integrity_hex\":\"2872e00b758a954616dd28452a79e8b190ce274c6383dce9edabb7b089b66ecfed181782da2a66bd187f37b24a8b4b7d51edb40b476912c862f1652e6e0f9c9c\",\"name\":\"@rollup/rollup-freebsd-x64\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-arm-gnueabihf-4.60.3.tgz\":{\"integrity_hex\":\"0d5e9f268c4461624ebda648b2893b2ab625d2d3ef81ae4e676caf28734d63293fdaba0c2ea4006c686befc110e58847a6784b2890f74b5585bac024994b95e6\",\"name\":\"@rollup/rollup-linux-arm-gnueabihf\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-arm-musleabihf-4.60.3.tgz\":{\"integrity_hex\":\"9902a8240cefb8eb3a17e4d9c9b40ee0639348c52eeefd16771124db892b43fb94c57a0f4ed1e3b9a52e3e6161b4170ce0ad289ecf27ac4dc9ca14ee085b53ff\",\"name\":\"@rollup/rollup-linux-arm-musleabihf\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-arm64-gnu-4.60.3.tgz\":{\"integrity_hex\":\"5a18e3daaa2227af8e389306a6d4d86b3689be33899be88a1e95d03353f72f31a3b7b15ffbe4e9ee71f837c27f05403b47d2077c3cb1e032487e589fc276e620\",\"name\":\"@rollup/rollup-linux-arm64-gnu\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-arm64-musl-4.60.3.tgz\":{\"integrity_hex\":\"e184cd1caa869e0e7eca266dde683bee79b2b827e635f5f87cf9b251aa4170893e05dc12c26096197394c615db0449051eda0de5ba0b8ffe4d38dfaee500bdb6\",\"name\":\"@rollup/rollup-linux-arm64-musl\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-loong64-gnu-4.60.3.tgz\":{\"integrity_hex\":\"494de4365864a48e14aa551cd955cf18af68f3ce99b127867cc017d9b6b66fc0ca98c5eae002fb294ae449655b6fb92856ac78d58733c7a771e4f35aae022b10\",\"name\":\"@rollup/rollup-linux-loong64-gnu\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-loong64-musl-4.60.3.tgz\":{\"integrity_hex\":\"ea50cb9798784d7a41d664dfdab4169c093f2dc5ebc7dbc17eefc34f94c83e1bcc85159a67933190873cbb8949026068ea49537b5cb05c8507163ca55b9d39b2\",\"name\":\"@rollup/rollup-linux-loong64-musl\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-ppc64-gnu-4.60.3.tgz\":{\"integrity_hex\":\"04ca3c6cec3c7af96ea7ff06f9c8f9c56b4fca9f77c4f772a12375e99cbdd10d906746584610ade99252c1bad1cc6f4702915a6e3c23da9db94d43c35ab873a9\",\"name\":\"@rollup/rollup-linux-ppc64-gnu\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-ppc64-musl-4.60.3.tgz\":{\"integrity_hex\":\"1342fc5f5759375fd1a61fb954f17a5e3d86ec926f3000955ed6a64c9203ad5238e18dcaf86f2041a30401abdba821936b5e889e9b6256b5fa78cea9989fbba8\",\"name\":\"@rollup/rollup-linux-ppc64-musl\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-riscv64-gnu-4.60.3.tgz\":{\"integrity_hex\":\"a1927f5876957c7522440b664c07a8dc371ebcdb15bc7f266efa1d8d9cbb0f940abc279f3b7ef54a2291a71a03702c41dcf4d14cb6b258192f98340a4dc5ffb3\",\"name\":\"@rollup/rollup-linux-riscv64-gnu\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-riscv64-musl-4.60.3.tgz\":{\"integrity_hex\":\"0e16f287b8fd1726ccdd869381a1e65402f003c0245304cf71cc8243bf531bd00952c310aa03750c311936be3e4147f0896bcb0ee996e6f770ce879417e4cdc5\",\"name\":\"@rollup/rollup-linux-riscv64-musl\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-s390x-gnu-4.60.3.tgz\":{\"integrity_hex\":\"7097755f95e11c7965b646b2a73d547162c0f00728222d5a5a1b2f6960ec903d68cf678a0b2a67aaf4d0f3290c348d114a69bb3644dd4aa4920fbcccd316ba22\",\"name\":\"@rollup/rollup-linux-s390x-gnu\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-x64-gnu-4.60.3.tgz\":{\"integrity_hex\":\"0c064304741f1b6a10ba163b99ce88dffa81e0b5367d00a346fc5b0f077f25dbdbf5fca93f8209e2a9adbba94d8deb3a079df5008f1c83568a0b6762f7b6d4c4\",\"name\":\"@rollup/rollup-linux-x64-gnu\",\"version\":\"4.60.3\"},\"@rollup__rollup-linux-x64-musl-4.60.3.tgz\":{\"integrity_hex\":\"711c6c13c735de664e877bcffb02c3c6940146b3870c818e5b20cbf774b2d066bccb9d797c1702da98d47c5c147b94fbb6abd3bd66c2a60d5444cfc05dd5885c\",\"name\":\"@rollup/rollup-linux-x64-musl\",\"version\":\"4.60.3\"},\"@rollup__rollup-openbsd-x64-4.60.3.tgz\":{\"integrity_hex\":\"41a59c220471a8475076126a5b80c972db07e870a6a39bc7c58d24ac7497e2332d3aa7f30be76a0c6b8733cedbbb81fc2417a26d6c7b8c5cfe87aff80bcc00e5\",\"name\":\"@rollup/rollup-openbsd-x64\",\"version\":\"4.60.3\"},\"@rollup__rollup-openharmony-arm64-4.60.3.tgz\":{\"integrity_hex\":\"01a5f04af522dd020fb6ba00530d6de721c6232a8a117c07e78594a1c168959869183aee25cb3c73ec4f343467e17890b12ecc1309d8b075b69743012c33245a\",\"name\":\"@rollup/rollup-openharmony-arm64\",\"version\":\"4.60.3\"},\"@rollup__rollup-win32-arm64-msvc-4.60.3.tgz\":{\"integrity_hex\":\"eb92c028cfdb0160ea28d11e94795c1ef9b657e55f6fc0ba20d1714174470af695375ac97f0af836f74fe05cb351a2ea59f68219a69d7fa51b4e6f3125e61f12\",\"name\":\"@rollup/rollup-win32-arm64-msvc\",\"version\":\"4.60.3\"},\"@rollup__rollup-win32-ia32-msvc-4.60.3.tgz\":{\"integrity_hex\":\"1043368328411793059c8eaf30a757d4b028b04eb6ed1181cc8a0631d2e5a0f6645eb50dd0292a82bd908bcf89df38a9ffc35556ba37fc58c1fad8e16548141c\",\"name\":\"@rollup/rollup-win32-ia32-msvc\",\"version\":\"4.60.3\"},\"@rollup__rollup-win32-x64-gnu-4.60.3.tgz\":{\"integrity_hex\":\"13911be47fc3a716a85c7fbe424bf6f1171425ba0ca2999d0d400b05ccef1cc7fb84d23168366ac18e652b5d942b504769c4a6beea681161aefa7f7ddd9d32d4\",\"name\":\"@rollup/rollup-win32-x64-gnu\",\"version\":\"4.60.3\"},\"@rollup__rollup-win32-x64-msvc-4.60.3.tgz\":{\"integrity_hex\":\"84fb7f6e02f9704f90a7efd33c706aa6d70080fce08f8ea63dc83fd7accd5266d09348fe98e11057ff8baaef1046d0d5dc493de50e85785213a6e865e8e4ec00\",\"name\":\"@rollup/rollup-win32-x64-msvc\",\"version\":\"4.60.3\"},\"@sveltejs__acorn-typescript-1.0.9.tgz\":{\"integrity_hex\":\"955257eaa120b3fe0339c453a68e7ab662b354fb685806956cbe217ceeedecd57097d0005f3411e9c8a17ac5b506634c3e5f9b2ba76b7aedac38a04fd90f4220\",\"name\":\"@sveltejs/acorn-typescript\",\"version\":\"1.0.9\"},\"@sveltejs__vite-plugin-svelte-6.2.4.tgz\":{\"integrity_hex\":\"a2efdde75412753c8ddba0fb87a752a6eb0029a66402218ce79fc02988bef40199c3babce611256e32b7904cb35c784b4a7448487398cd581eeb1d23459ec35c\",\"name\":\"@sveltejs/vite-plugin-svelte\",\"version\":\"6.2.4\"},\"@sveltejs__vite-plugin-svelte-inspector-5.0.2.tgz\":{\"integrity_hex\":\"4d9cd14dc12d65f7c809202864690f4a5e84b6c8f6b68ace56bc7a530d0aa57c6b79cf4683a8c5590eb4437f8b98d19f652c4744264beef5d56485a6b95e7422\",\"name\":\"@sveltejs/vite-plugin-svelte-inspector\",\"version\":\"5.0.2\"},\"@tauri-apps__api-2.11.0.tgz\":{\"integrity_hex\":\"ec28a760e0e1932f6598edb7c479d416fd17b78ddf6ed58ccb165c2dc44194591c8172ae122ac1bc7a66b49f3d60c87278672adb45ae738ec56b85e3ca78b2c0\",\"name\":\"@tauri-apps/api\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-2.11.0.tgz\":{\"integrity_hex\":\"5b959bbaab1bda91c53d38f84da44d2938f9af05e10d284f88b498f53d7ccb8a2e491fcd342a6d00417116c06dc8d4602fa56cd5afeaf4bcdfaaa6331300be27\",\"name\":\"@tauri-apps/cli\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-darwin-arm64-2.11.0.tgz\":{\"integrity_hex\":\"51f31e0cd96020fdb9dab9bf2924eebbcc876ad3ee6b94e3b541147fe8f223357004d70897b63091da5f8fe7b98d5560dc47c24e9fb8830b8bd5d369805f1c96\",\"name\":\"@tauri-apps/cli-darwin-arm64\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-darwin-x64-2.11.0.tgz\":{\"integrity_hex\":\"958d7e68f960c8c37bbe08ed09d437f963837d991e6c07319eb0ab3b41e3a83a4a49789e0e4ac96e29aa79aa0ce11c214d2ac22d11df558898adf139135df5b6\",\"name\":\"@tauri-apps/cli-darwin-x64\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-linux-arm-gnueabihf-2.11.0.tgz\":{\"integrity_hex\":\"e6e08fd00bac80ddcdaca0bc12992e2708de93593ca447df05dba0252a573decbf4066cf11bf2f679e369ff8222769993e33129650e47611b64080e9058e0fa5\",\"name\":\"@tauri-apps/cli-linux-arm-gnueabihf\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-linux-arm64-gnu-2.11.0.tgz\":{\"integrity_hex\":\"9680cfaad4473126c872b1f65417781a01e842517b8c99eb663eccc40da58f5722c52fe31203003c5aa3f3753a5af8deb5ee077d8a656c4fe00a948589f03d8f\",\"name\":\"@tauri-apps/cli-linux-arm64-gnu\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-linux-arm64-musl-2.11.0.tgz\":{\"integrity_hex\":\"0ed484f1906507d1fe2fe78791f6779b2b74d04544c800777b8d63b841e8136a93f3c7e056526fcabc1af5265873fc53c024bd4e798af91f38b6983e66c020ed\",\"name\":\"@tauri-apps/cli-linux-arm64-musl\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-linux-riscv64-gnu-2.11.0.tgz\":{\"integrity_hex\":\"e507604b82c3fa49ed0a52356a3d899b08d6dfc2e8b0d5f1c027bcbe2207130a98216b8c3dd34421abbafdc2e8808dfc633c7d0e77c23d17c458bc88fb9962f1\",\"name\":\"@tauri-apps/cli-linux-riscv64-gnu\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-linux-x64-gnu-2.11.0.tgz\":{\"integrity_hex\":\"e54ca73d7a3766af6486355d01b0fe62881e2e5b5d55478e6a1da2a1220cdedbba1fbc18f6f332eab806261bfdaf947c6579a4f46b6d322a6976a6095ab9cb9c\",\"name\":\"@tauri-apps/cli-linux-x64-gnu\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-linux-x64-musl-2.11.0.tgz\":{\"integrity_hex\":\"08dcfb7c76c0a73d59ca186aef78ed1a7f49aa034457f9485a74e7528ea1eae8f0fa61ec4e690bb33bc948cf16e8905a0e33694d316bfd148da152f914cc1c4e\",\"name\":\"@tauri-apps/cli-linux-x64-musl\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-win32-arm64-msvc-2.11.0.tgz\":{\"integrity_hex\":\"2be6ebf955d9f97c749fff45756a21a56e5482afb615052925272a70f975853c577e1ddf823620b78a80d8d82b8e5268fb364f36b994325f8d2ef9b4b9f12a05\",\"name\":\"@tauri-apps/cli-win32-arm64-msvc\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-win32-ia32-msvc-2.11.0.tgz\":{\"integrity_hex\":\"38557eb3730b66777be73974640154e6b88ca462b8c1a50403c643ba28c3b27914d1bb73fe01e1aa1e635653a7f2d872be076d4f75f2a31aa8d3df4c3227c7de\",\"name\":\"@tauri-apps/cli-win32-ia32-msvc\",\"version\":\"2.11.0\"},\"@tauri-apps__cli-win32-x64-msvc-2.11.0.tgz\":{\"integrity_hex\":\"01e0d358177670e67a4d7d77dc15aca28f8bbad1bda342517208ccb087cb135dd9ba0a6008cbffd9d25b522046791bdb3ce1a29f90376989ac02b3d557a6521d\",\"name\":\"@tauri-apps/cli-win32-x64-msvc\",\"version\":\"2.11.0\"},\"@tsconfig__svelte-5.0.8.tgz\":{\"integrity_hex\":\"524367c35fe81447de711f32a721c842e5987643ef1e2c1c43bf2c87eca622262817eb9ce47d5405eb5b8f2a93faf806277a9037a9e1b9c26f897e877ac5ad29\",\"name\":\"@tsconfig/svelte\",\"version\":\"5.0.8\"},\"@types__estree-1.0.8.tgz\":{\"integrity_hex\":\"7561f31dad96a845c8fced44f4e8eba1c313289976992ac4a258752289abbfa53e26e3706875ec5f1f5b2eee601bb05458520dd2c90840943f2f5ac87b1e17eb\",\"name\":\"@types/estree\",\"version\":\"1.0.8\"},\"@types__node-24.12.2.tgz\":{\"integrity_hex\":\"035b2b7b6ea47bb1c322e63f336de777d81f07e9eb9a1b58c8c20d6e3235cc727162d78a47aa92317e7a16c9a331c0dbdd231c8c983906245180e082ff2043d2\",\"name\":\"@types/node\",\"version\":\"24.12.2\"},\"@types__trusted-types-2.0.7.tgz\":{\"integrity_hex\":\"49c68f767d5d41cce06e5d101537933a65471542eddfde17260390368c95859eabdaf2e730b25f04f779dd2079d93ff71b7e95235fe0d8c65a5f47300ee5ec7f\",\"name\":\"@types/trusted-types\",\"version\":\"2.0.7\"},\"acorn-8.16.0.tgz\":{\"integrity_hex\":\"51527213d32db4eb014080cac35b246fd9c0c10b91e70b860f7fbcd8ae89809966fd8f8a23dda836c30d199098743b15b511d26a4d29715e439e8e7ee2387db3\",\"name\":\"acorn\",\"version\":\"8.16.0\"},\"aria-query-5.3.1.tgz\":{\"integrity_hex\":\"67f65e3a0565edb712619feefeb8747cea6f129abffcb66675b917c9ceecc95ce33c085f39af5e6ec7534a31010d4e2fb399c2f7c29f76e8f5b85a34ab2113de\",\"name\":\"aria-query\",\"version\":\"5.3.1\"},\"axobject-query-4.1.0.tgz\":{\"integrity_hex\":\"a888f41bdc196cc18d2e32e68353d3eafda613d007db3967003243ff6b42e84d348609a150e7c407a82b7873c07cb452b9f1ea44e2144e4c3a13e337947d0f4d\",\"name\":\"axobject-query\",\"version\":\"4.1.0\"},\"chokidar-4.0.3.tgz\":{\"integrity_hex\":\"420ceef247c1be8f9c038f7ada39cfd4a912e83a29e4d4ba83b4792c5609af86fc51bf783cf417524b02c3d3ef5e87973d145d751342e42d4941447648c1ad9c\",\"name\":\"chokidar\",\"version\":\"4.0.3\"},\"clsx-2.1.1.tgz\":{\"integrity_hex\":\"7989b441606d52b0566561b4777f3a386030d7a67df793e2395a3607b6e35926c779d1a5e5ed1959aabae6438681448d7ac1080e407d2126d383f24af5d84264\",\"name\":\"clsx\",\"version\":\"2.1.1\"},\"colorjs.io-0.5.2.tgz\":{\"integrity_hex\":\"b70995a22cc45bbca5652377d8e80a757466a35aa0fb04f9ffa0b7c6ee5bf50b16cd21408472e7db177cae8d1d882b0a7c28f545d6933ff9eb716faf02840f23\",\"name\":\"colorjs.io\",\"version\":\"0.5.2\"},\"deepmerge-4.3.1.tgz\":{\"integrity_hex\":\"dec52a6cc11cefb5eaa5d34eec547246883e796de987e19809b8feacafae63244cbb0b15cb4acc895b4f9fe40994a16f58fff53d8a5aa6a627d0c7b6927167f8\",\"name\":\"deepmerge\",\"version\":\"4.3.1\"},\"detect-libc-2.1.2.tgz\":{\"integrity_hex\":\"06d8f604e38ef37a375b21f9f5ef0c817b3111055c6ab9143a9118aee6c1d2eaf09cdd74c90dfae2bb22072535d67665a966199b4e62fe87fb8a8e26ce2841b5\",\"name\":\"detect-libc\",\"version\":\"2.1.2\"},\"devalue-5.8.0.tgz\":{\"integrity_hex\":\"db303da4512c9e9eef58165b5c5e4902002ad1fb1422dff55cf6d1880991577969ff60b7ba9cc7fac0038b2cbae9a1428a1a0b12cad01f134ce70d602037ec06\",\"name\":\"devalue\",\"version\":\"5.8.0\"},\"esbuild-0.27.7.tgz\":{\"integrity_hex\":\"231a626d38f25679ab210a396aa3690a0a00080fdd4ca2d39613078a154785d9312b23ced6e041b61ba64f4add1e672c93db8ca272164b49b81658d6cc82e1df\",\"name\":\"esbuild\",\"version\":\"0.27.7\"},\"esm-env-1.2.2.tgz\":{\"integrity_hex\":\"129c6bbfe36bfc268be1970518f24860b585a26f98795d43a8c2c726811df52611c4d6da16bb81c1f117fe49075097f9e63dbe4d46e60dc9ae8a56cfd539971c\",\"name\":\"esm-env\",\"version\":\"1.2.2\"},\"esrap-2.2.6.tgz\":{\"integrity_hex\":\"58dd1c947b746b89b30bbf34501555069b23e2f4928ce14d45dd968d8b5db81f4778ac66d6c8c730d5302c41d58c8dc5742403fc7bab833f5fb5b284ccfefd3b\",\"name\":\"esrap\",\"version\":\"2.2.6\"},\"fdir-6.5.0.tgz\":{\"integrity_hex\":\"b486d8b596ee70eb340511aa3c992c84951874bf920c7edd54cf208f2f84469dd60148cb105244fb4da46a7c87b708d63a7c2b298062c0098cd29e242c90275e\",\"name\":\"fdir\",\"version\":\"6.5.0\"},\"fsevents-2.3.3.tgz\":{\"integrity_hex\":\"e71a037d7f9f2fb7da0139da82658fa5b16dc21fd1efb5a630caaa1c64bae42defbc1d181eb805f81d58999df8e35b4c8f99fade4d36d765cda09c339617df43\",\"name\":\"fsevents\",\"version\":\"2.3.3\"},\"has-flag-4.0.0.tgz\":{\"integrity_hex\":\"1329094ff4352a34d672da698080207d23b4b4a56e6548e180caf5ee4a93ba6325e807efdc421295e53ba99533a170c54c01d30c2e0d3a81bf67153712f94c3d\",\"name\":\"has-flag\",\"version\":\"4.0.0\"},\"immutable-5.1.5.tgz\":{\"integrity_hex\":\"b7bc5c9b6b22c3e86550cebc23e50438afb3f3847398de7d6acf4367b3f5974f7de03294595ed45c1310655c5aa0c49143e3c165b1c23a806dedadb0c4e32df8\",\"name\":\"immutable\",\"version\":\"5.1.5\"},\"is-extglob-2.1.1.tgz\":{\"integrity_hex\":\"49b29b00d90deb4dd58b88c466fe3d2de549327e321b0b1bcd9c28ac4a32122badb0dde725875b3b7eb37e1189e90103a4e6481640ed9eae494719af9778eca1\",\"name\":\"is-extglob\",\"version\":\"2.1.1\"},\"is-glob-4.0.3.tgz\":{\"integrity_hex\":\"c5e9526b21c7dfa66013b6568658bba56df884d6cd97c3a3bf92959a4243e2105d0f7b61f137e4f6f61ab0b33e99758e6611648197f184b4a7af046be1e9524a\",\"name\":\"is-glob\",\"version\":\"4.0.3\"},\"is-reference-3.0.3.tgz\":{\"integrity_hex\":\"8b1909a2a42f00ff3c13ac0bc9d2c61aa089b2b1549eaa07e879da73307c5e60c7d6869653ec71769b6f8a44e068486d679dcacba617881b942365972cc0b08f\",\"name\":\"is-reference\",\"version\":\"3.0.3\"},\"locate-character-3.0.0.tgz\":{\"integrity_hex\":\"496d77c2cec18da789ea9ed0e823b69dc85b6047375f727a5ab9934c3b68ef230fa954994d4c98e538db89df806fc80b9c04edca062d8832091904519f664e88\",\"name\":\"locate-character\",\"version\":\"3.0.0\"},\"magic-string-0.30.21.tgz\":{\"integrity_hex\":\"bddd85e1853211728670b1e8abe4c4c828f1b9e49e1e7171cb28cda7cd328345d5e2f5219c37abfe5bef96a33f6ab0796d740de4adbfde88a7c82472c7c4f609\",\"name\":\"magic-string\",\"version\":\"0.30.21\"},\"mri-1.2.0.tgz\":{\"integrity_hex\":\"b73cec91bddb1bc2ef606145fe60d3a6ade3a48e90f707372c49816a086ef83742b2c77515a90dec17348553661321aad5bab74607e409bddc9902e934f3aba0\",\"name\":\"mri\",\"version\":\"1.2.0\"},\"nanoid-3.3.12.tgz\":{\"integrity_hex\":\"641f511ffdfdaa9ab956ee98f8d99468585047aa69f8cd97b7be970671300da19c540aa196fc6b9770766ca4b90f7347dd047beafdda4ab29a17f2a2cbb944b5\",\"name\":\"nanoid\",\"version\":\"3.3.12\"},\"node-addon-api-7.1.1.tgz\":{\"integrity_hex\":\"e66ddbb32ae3156135c5fee7cfb61774de2e76756d5caebf61f827e6a9da84be9b0a47f6c8ab789379ee4ca02d4f8af7206f09351da772c20c759b80cc98c741\",\"name\":\"node-addon-api\",\"version\":\"7.1.1\"},\"obug-2.1.1.tgz\":{\"integrity_hex\":\"b93a85f4cb8fada010f88b273dfdfae911b870ff51b548bb30b3b537728473ec1bd1aeb22a978bd259a4d880758d8e4a1cf0254dce93fc945d0bf62ac4737091\",\"name\":\"obug\",\"version\":\"2.1.1\"},\"picocolors-1.1.1.tgz\":{\"integrity_hex\":\"c5c787dac9e1b5be4cf658aa0ec984c39ea57b7efa993664117fe311bfd1c4d1727a036e97b78db250973fd1438ff2dcbb45fc284c8c71e3f69eda5a1eb0c454\",\"name\":\"picocolors\",\"version\":\"1.1.1\"},\"picomatch-4.0.4.tgz\":{\"integrity_hex\":\"40ff3c0402af31a9bfdcdc47eaf8f6a36d51e8c8f165401dea7970012fe99c6bcdf4854ba1c2c7c46608cc5860e9f510fb9b61e8fe1dbf8796f635f70d2223ec\",\"name\":\"picomatch\",\"version\":\"4.0.4\"},\"postcss-8.5.14.tgz\":{\"integrity_hex\":\"4a848be3e39212d47df4b1c56508892e44f9f42e41d5a9863b53734f08fb4d3d6a0948143ba8713afce4398c43faf32b5c13375c920ace892811176a42afd99a\",\"name\":\"postcss\",\"version\":\"8.5.14\"},\"readdirp-4.1.2.tgz\":{\"integrity_hex\":\"18387090b7f2c162f6b3abc48f286b8be79799f1fa8f52fb244dbb5a1a8b798ce887f0370c16981848f61ff1c56429ff90c7e29bbdc55f11094f0d3a5adc50c2\",\"name\":\"readdirp\",\"version\":\"4.1.2\"},\"rollup-4.60.3.tgz\":{\"integrity_hex\":\"a4040af476a513ce104a6e0fa3712658864f7771678e44a156488c973d62962816624590ef01d87753c5fd3ed06794d5483eae493a27e6005531233825f055f8\",\"name\":\"rollup\",\"version\":\"4.60.3\"},\"rxjs-7.8.2.tgz\":{\"integrity_hex\":\"76129ff74dd4fcf41963a6e834db4019d59b1bce5601b8d3ff5c58a19202ec5018d3259aa4e05056c56b0e5e7c5bcebffded55a4c341b5157831a5df74cc9214\",\"name\":\"rxjs\",\"version\":\"7.8.2\"},\"sade-1.8.1.tgz\":{\"integrity_hex\":\"c5a9770995f55e5a3f938029c0216b1d50028bd7c1a89ed5fa6c2106cb9fff520e29b072d3df057b1f966bfe5032e6f0d3da5267fbbc118f0f5a07af26c5e9d4\",\"name\":\"sade\",\"version\":\"1.8.1\"},\"sass-1.99.0.tgz\":{\"integrity_hex\":\"9205b5dcce780d407b22c2113392ef264365a47f9684ca68a1471a5861404641754dcf36bfd9885a409b0987fe301be92140527923938a5a598c43ebd95604e9\",\"name\":\"sass\",\"version\":\"1.99.0\"},\"sass-embedded-1.99.0.tgz\":{\"integrity_hex\":\"805fe3b91d5a5f4da564792fc31745f3449aa6441e8367deb680c5ea021090d6d2c39604505b29324c864e33e38194a0207b99a72f96cf83e579b2a72d732376\",\"name\":\"sass-embedded\",\"version\":\"1.99.0\"},\"sass-embedded-all-unknown-1.99.0.tgz\":{\"integrity_hex\":\"a8f2111bc5218e8ebf38ac802a2c539f0325893cfeb7d2ba0ee9349b1e73f8aee7d13b37f0d489cf6b230e773b700ffc57d2dbdead3d1f7f1d67508bc03facb3\",\"name\":\"sass-embedded-all-unknown\",\"version\":\"1.99.0\"},\"sass-embedded-android-arm-1.99.0.tgz\":{\"integrity_hex\":\"107bc9d02eff56e3fbf10afa7fc8085155260aa228ac4429c36ca9ddcb3748c834d99bae9a58635ef9137050711e615d151db7bd3364d569e163a412795d6715\",\"name\":\"sass-embedded-android-arm\",\"version\":\"1.99.0\"},\"sass-embedded-android-arm64-1.99.0.tgz\":{\"integrity_hex\":\"7cd1e17673f6df2aaa89e09b01dca6e0de3b025792c236cdb7a398218c780dd00219db44463401e22397fd368ab16d37e0cba97c5ed28e70002bcc3b3ed95db6\",\"name\":\"sass-embedded-android-arm64\",\"version\":\"1.99.0\"},\"sass-embedded-android-riscv64-1.99.0.tgz\":{\"integrity_hex\":\"e33a83151be01834cbe6f4c7b88851c54a571688740b2ec69b9630935f4049df127adb66775e1874f4593e63317e04b5187dbdd8fa1f5757ead627e248425607\",\"name\":\"sass-embedded-android-riscv64\",\"version\":\"1.99.0\"},\"sass-embedded-android-x64-1.99.0.tgz\":{\"integrity_hex\":\"524e7793f74662dd3846338be2016367467d0c7f432a1f0803c5ac5d490daacc5eac0ca0a32df3a91052db39e07c4f4ada388e33ceeafb5475a7cee8af2f6841\",\"name\":\"sass-embedded-android-x64\",\"version\":\"1.99.0\"},\"sass-embedded-darwin-arm64-1.99.0.tgz\":{\"integrity_hex\":\"bbad7fed4dc818baa83ba80bf801de880b654cf17024ad7ef7ae14f20a78e59374873875cab0117f93b59a2bd7bfc36736026f6c6db05896e23593f4946fe54e\",\"name\":\"sass-embedded-darwin-arm64\",\"version\":\"1.99.0\"},\"sass-embedded-darwin-x64-1.99.0.tgz\":{\"integrity_hex\":\"8ff92493f35c5dd21a99e2decd27d78e00a206455c03e1bad005eb5fbebcff78349a22b583b33d763ef13a109bd62effc107a2108debc362cbb8eeb7c51227e0\",\"name\":\"sass-embedded-darwin-x64\",\"version\":\"1.99.0\"},\"sass-embedded-linux-arm-1.99.0.tgz\":{\"integrity_hex\":\"778223259ad7dbe030076602cb52724b0769b4910234ffd67c040b525f2dc48de46bcfdddd3508d79e46b5e967a195248a8db5d4fc08785bef01e67d4573d09f\",\"name\":\"sass-embedded-linux-arm\",\"version\":\"1.99.0\"},\"sass-embedded-linux-arm64-1.99.0.tgz\":{\"integrity_hex\":\"6ed35c16922d701e7a2f8d27f210de2fbb1148c2c35d0e7a9c1e61d9d79d749c759fad2ba4a4849499a4683187b6992b63e093b43455d056438c779325d7587b\",\"name\":\"sass-embedded-linux-arm64\",\"version\":\"1.99.0\"},\"sass-embedded-linux-musl-arm-1.99.0.tgz\":{\"integrity_hex\":\"da0bc73aea60230df2b5ab574f89c5528c3bd4b15bb8e64f1301be1d4cdc3500c7f2e7b8133f1caf4defb2fe4c0efde522338a717c03bd60fdf34b75f0cc24a1\",\"name\":\"sass-embedded-linux-musl-arm\",\"version\":\"1.99.0\"},\"sass-embedded-linux-musl-arm64-1.99.0.tgz\":{\"integrity_hex\":\"1e2d9bb7f22b3393f81412b3e847070259e2c1fa68cfd9a74ddbd2779f32f9abc0dd200d33beaea489007526b203c646c322f7819a24aeed402833c5f6524337\",\"name\":\"sass-embedded-linux-musl-arm64\",\"version\":\"1.99.0\"},\"sass-embedded-linux-musl-riscv64-1.99.0.tgz\":{\"integrity_hex\":\"98aa86bd5689f6b1ccab266c1749229107b834ed1fe28b1bebbf97ea72e10625432afc9acd01c9df3250ade35e7c8137eb22f6b231c8725481fff329af36900e\",\"name\":\"sass-embedded-linux-musl-riscv64\",\"version\":\"1.99.0\"},\"sass-embedded-linux-musl-x64-1.99.0.tgz\":{\"integrity_hex\":\"86e86038c98e737d2bec21fba9b45b4fd2dead21064a75ae4b809834eb24afd06f35e429e1d227785b9f351199ee190e03150cf03825c4864937f732013f7913\",\"name\":\"sass-embedded-linux-musl-x64\",\"version\":\"1.99.0\"},\"sass-embedded-linux-riscv64-1.99.0.tgz\":{\"integrity_hex\":\"99ebc53c8140561ac7f744c789fc4b7ce9ed1661ed70428e71d5a77a9da02745f80d5bdae008952119507bfef0f49171e7e8270d1135a1a249933b8552e619b0\",\"name\":\"sass-embedded-linux-riscv64\",\"version\":\"1.99.0\"},\"sass-embedded-linux-x64-1.99.0.tgz\":{\"integrity_hex\":\"f64ec89142ea219742215b7831ba2bcadeaf37c3239a6dc4848d4fde60a5539cb98b7c0b2b91310b771b556934e3b2ac203fdfbc1d512ec96a8215c9c79068c4\",\"name\":\"sass-embedded-linux-x64\",\"version\":\"1.99.0\"},\"sass-embedded-unknown-all-1.99.0.tgz\":{\"integrity_hex\":\"3fb331894b4bfd7cc6a373d7d02681f2534d1052d058a8a43c0f296cacadc7d6422d948392dd8d25c7406db941feca8cb38015dc42b635a755f2b23f762ab7c6\",\"name\":\"sass-embedded-unknown-all\",\"version\":\"1.99.0\"},\"sass-embedded-win32-arm64-1.99.0.tgz\":{\"integrity_hex\":\"f30869b16ed2fae3bc400a4a7d0b9cdfa9b73fd1084b36d564e802efd828a1be2a1b2d3dbbc1b3feb62fc3c875a6b2434a396da471a13b3044e8b0f3ed6bf357\",\"name\":\"sass-embedded-win32-arm64\",\"version\":\"1.99.0\"},\"sass-embedded-win32-x64-1.99.0.tgz\":{\"integrity_hex\":\"8a9b8ebf54762b83077ae0840191a9b946c08266b881bd2c75a732ad38c9b4c3b2fce63d52f59f565c04add074f4a224a787cf0e94090c97ef60de9b0bc8de36\",\"name\":\"sass-embedded-win32-x64\",\"version\":\"1.99.0\"},\"source-map-js-1.2.1.tgz\":{\"integrity_hex\":\"51758c2a12cec1529bef6f0852d40f5f17d853ebac7726ed52b2bff2e184f0240cbeb84ea70bf30c1c23d108522fb31073bbc8b084811bc550f3e203431a5f40\",\"name\":\"source-map-js\",\"version\":\"1.2.1\"},\"supports-color-8.1.1.tgz\":{\"integrity_hex\":\"3295043763a876d533c6f29097bd9c505ed14391221ec1af4ac546d226bd73945b5862f6088e02ec4a4f4bc513048a659e5cd988db95e7ac3e16e371cb7b72d9\",\"name\":\"supports-color\",\"version\":\"8.1.1\"},\"svelte-5.55.5.tgz\":{\"integrity_hex\":\"dae0acfcb67dbacf8092d77360933c39cc50f2a9cf4b592968eeecc864ff3203bee90af561b97e4ea3eafbdeeeecf1ea9a6325c9ee59928c9738dcb99a38c06f\",\"name\":\"svelte\",\"version\":\"5.55.5\"},\"svelte-check-4.4.8.tgz\":{\"integrity_hex\":\"ebb69d7e0068c7978d48d22f208c20162cca19d711ac6a6232834eda86c7718b8bcfb8936bc5e09bf3465379ed3059cd9bc2b582b14e206e8784c2d7fef70df3\",\"name\":\"svelte-check\",\"version\":\"4.4.8\"},\"sync-child-process-1.0.2.tgz\":{\"integrity_hex\":\"f250feb762abad2709ffb297092c9f853dff851abbf2b0b4c0116a3495efde66729fa856db2a4cd39266952beda916deaba8ea03de281dbc40af6bd8b09f2f0c\",\"name\":\"sync-child-process\",\"version\":\"1.0.2\"},\"sync-message-port-1.2.0.tgz\":{\"integrity_hex\":\"80043daab50dfd40b2a47b4615b6deed173f7fd6f33bcf08c2b1bc4c3a3f68c2800292b20fa1375b80a6d047e17c16fa67a48ab79f6d4c24df0fe9f5c6602f32\",\"name\":\"sync-message-port\",\"version\":\"1.2.0\"},\"tinyglobby-0.2.16.tgz\":{\"integrity_hex\":\"a67f7d561a0009847c9c51e1c6a8b1faebec6d78a77806ac5a6e688d7a0df311302b929ddff4eb84d9f5c01cae0f9d94c5644bcbca6efa444c9e2122e84abd66\",\"name\":\"tinyglobby\",\"version\":\"0.2.16\"},\"tslib-2.8.1.tgz\":{\"integrity_hex\":\"a0916ef781d06fe29576e49440bef09e99aa9df98bb0e03f9c087a6fa107d30084a0ad3f98f79753a737c0a0d5f373243ae1cf447b525ca294f7d2016b34bfdb\",\"name\":\"tslib\",\"version\":\"2.8.1\"},\"typescript-5.9.3.tgz\":{\"integrity_hex\":\"8e5d6f6733c38a72ebf5e52ddc9feded5e8580d130f508ef04f772b33f4a7d00c3e357d0ac2d98e2f290762694a454f86d795bd511e12e9a7cc2d9ba3394e04b\",\"name\":\"typescript\",\"version\":\"5.9.3\"},\"undici-types-7.16.0.tgz\":{\"integrity_hex\":\"673f9a6564a3f0b13ace8c43fb1ae387855f9081bc61ae8bbd8919aad5101893d98d8979df2a42694c16aa8ede234c7ae8a046791a3e9a504490c49e499dfc37\",\"name\":\"undici-types\",\"version\":\"7.16.0\"},\"varint-6.0.0.tgz\":{\"integrity_hex\":\"7171085ba71faf5e6516fe7ade4e06b95b96fdf8b08e49f2b43dfb8c838b49d496b8e23a5a73bfa0ac263f61504d4da5d352cff3f3394d2009a7351a19edee5a\",\"name\":\"varint\",\"version\":\"6.0.0\"},\"vite-7.3.2.tgz\":{\"integrity_hex\":\"05bcb734eb276b68ec8df2d538729eb3cb06c209784d3d04eafbe96209c0603205fed89eecc45a16d8662ae1f1d4d4978e24ee7971f7768f3414c420bc492d46\",\"name\":\"vite\",\"version\":\"7.3.2\"},\"vitefu-1.1.3.tgz\":{\"integrity_hex\":\"b9be28907ed9e4a2e36fa843ca3aab197a96b56be861d5372069bf368ae98079dc2a82d309f4486ef961066eebd18b2d21a411625a78c846c5a8370a4b35d24a\",\"name\":\"vitefu\",\"version\":\"1.1.3\"},\"zimmerframe-1.1.4.tgz\":{\"integrity_hex\":\"079f0d18112873c63d31658240697f82af710427b822228cd1adb1ec665d40a396e44c6bf12d56db827a3a03359e32bcc42446bc02482ff3315c77fa4a499029\",\"name\":\"zimmerframe\",\"version\":\"1.1.4\"}},\"store_version\":\"v10\"}",
+        "dest-filename": "pnpm-manifest.json",
+        "dest": "flatpak-node"
+    },
+    {
+        "type": "script",
+        "commands": [
+            "version=$(node --version | sed \"s/^v//\")",
+            "nodedir=$(dirname \"$(dirname \"$(which node)\")\")",
+            "mkdir -p \"flatpak-node/cache/node-gyp/$version\"",
+            "ln -s \"$nodedir/include\" \"flatpak-node/cache/node-gyp/$version/include\"",
+            "echo 11 > \"flatpak-node/cache/node-gyp/$version/installVersion\""
+        ],
+        "dest-filename": "setup_sdk_node_headers.sh",
+        "dest": "flatpak-node"
+    },
+    {
+        "type": "shell",
+        "commands": [
+            "mkdir -p \"bin/@esbuild\"",
+            "cp \".package/@esbuild/linux-arm64@0.27.7/bin/esbuild\" \"bin/@esbuild/linux-arm64@0.27.7\"",
+            "ln -sf \"@esbuild/linux-arm64@0.27.7\" \"bin/esbuild-current\""
+        ],
+        "dest": "flatpak-node/cache/esbuild",
+        "only-arches": [
+            "aarch64"
+        ]
+    },
+    {
+        "type": "shell",
+        "commands": [
+            "mkdir -p \"bin/@esbuild\"",
+            "cp \".package/@esbuild/linux-arm@0.27.7/bin/esbuild\" \"bin/@esbuild/linux-arm@0.27.7\"",
+            "ln -sf \"@esbuild/linux-arm@0.27.7\" \"bin/esbuild-current\""
+        ],
+        "dest": "flatpak-node/cache/esbuild",
+        "only-arches": [
+            "arm"
+        ]
+    },
+    {
+        "type": "shell",
+        "commands": [
+            "mkdir -p \"bin/@esbuild\"",
+            "cp \".package/@esbuild/linux-ia32@0.27.7/bin/esbuild\" \"bin/@esbuild/linux-ia32@0.27.7\"",
+            "ln -sf \"@esbuild/linux-ia32@0.27.7\" \"bin/esbuild-current\""
+        ],
+        "dest": "flatpak-node/cache/esbuild",
+        "only-arches": [
+            "i386"
+        ]
+    },
+    {
+        "type": "shell",
+        "commands": [
+            "mkdir -p \"bin/@esbuild\"",
+            "cp \".package/@esbuild/linux-x64@0.27.7/bin/esbuild\" \"bin/@esbuild/linux-x64@0.27.7\"",
+            "ln -sf \"@esbuild/linux-x64@0.27.7\" \"bin/esbuild-current\""
+        ],
+        "dest": "flatpak-node/cache/esbuild",
+        "only-arches": [
+            "x86_64"
+        ]
+    },
+    {
+        "type": "shell",
+        "commands": [
+            "python3 flatpak-node/populate_pnpm_store.py flatpak-node/pnpm-manifest.json flatpak-node/pnpm-tarballs flatpak-node/pnpm-store",
+            "echo \"store-dir=$PWD/flatpak-node/pnpm-store\" >> .npmrc",
+            "bash flatpak-node/setup_sdk_node_headers.sh"
+        ]
+    }
+]

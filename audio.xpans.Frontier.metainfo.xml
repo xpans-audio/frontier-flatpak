@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<component type="desktop-application">
+  <id>audio.xpans.Frontier</id>
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <name>Frontier</name>
+  <summary>Render spatial audio scenes in the xpans Ecosystem</summary>
+
+  <supports>
+      <control>pointing</control>
+      <control>keyboard</control>
+  </supports>
+
+  <description>
+    <p>
+    Frontier lets you render source-based spatial audio scenes in the xpans
+    Ecosystem to deliverable, channel-based audio files.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">audio.xpans.Frontier.desktop</launchable>
+
+  <screenshots>
+  </screenshots>
+
+  <url type="homepage">https://xpans.audio/create/frontier</url>
+  <project_group>xpans</project_group>
+
+  <releases>
+    <release version="0.1.0" date="2026-05-06">
+      <description>
+        <p>First release</p>
+      </description>
+    </release>
+  </releases>
+</component>
